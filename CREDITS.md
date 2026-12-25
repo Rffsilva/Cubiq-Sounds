@@ -1,0 +1,885 @@
+# Cubiq sound library
+
+10968 real recordings. Licences: CC0-1.0 8808, CC-BY-3.0 1487, CC-BY-4.0 673.
+
+Every recording is CC0 or CC-BY. CC-BY recordings need their author credited when a game uses them; the engine writes that credit into the game's CREDITS.md automatically. Converted to Ogg Vorbis; otherwise unchanged except where cut to one event.
+
+## CC-BY authors
+
+- -GeorgeDiamond- (CC-BY-4.0): 1 recording(s); https://freesound.org/s/578643/
+- -sihiL (CC-BY-3.0): 1 recording(s); https://freesound.org/s/213842/
+- 13GPanska_Tatar_Filip (CC-BY-3.0): 2 recording(s); https://freesound.org/s/378586/
+- 14GPanskaLetko_Dominik (CC-BY-3.0): 1 recording(s); https://freesound.org/s/419276/
+- 14GPanskaValaChristoffer (CC-BY-4.0): 3 recording(s); https://freesound.org/s/420161/
+- 150134 (CC-BY-3.0): 2 recording(s); https://freesound.org/s/327072/, https://freesound.org/s/327079/
+- 15FPanskaHajkova_Adela (CC-BY-3.0): 2 recording(s); https://freesound.org/s/462549/
+- 16FPanskaStochl_Frantisek (CC-BY-3.0): 6 recording(s); https://freesound.org/s/499240/, https://freesound.org/s/499242/, https://freesound.org/s/499245/, https://freesound.org/s/499251/
+- 16HPanskaKanclirova_Victoria (CC-BY-3.0): 1 recording(s); https://freesound.org/s/497310/
+- 16HPanskaPsotovaNela (CC-BY-3.0): 1 recording(s); https://freesound.org/s/498005/
+- 190042 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/487530/
+- 190060 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/492647/
+- 2imitk (CC-BY-3.0): 1 recording(s); https://freesound.org/s/279044/
+- 32cheeseman32 (CC-BY-4.0): 1 recording(s); https://freesound.org/s/180838/
+- 32cheeseman32 (CC-BY-3.0): 4 recording(s); https://freesound.org/s/175939/, https://freesound.org/s/175940/
+- 890troller (CC-BY-3.0): 2 recording(s); https://freesound.org/s/188030/
+- _def (CC-BY-3.0): 3 recording(s); https://freesound.org/s/346498/, https://freesound.org/s/346499/, https://freesound.org/s/346519/
+- _tyler7687 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/508171/
+- aaronsiler (CC-BY-4.0): 1 recording(s); https://freesound.org/s/128978/
+- aboe (CC-BY-3.0): 2 recording(s); https://freesound.org/s/68951/
+- aboxinghelena (CC-BY-3.0): 1 recording(s); https://freesound.org/s/401139/
+- Acekat13X31 (CC-BY-4.0): 1 recording(s); https://freesound.org/s/515686/
+- AcousticMemory (CC-BY-3.0): 1 recording(s); https://freesound.org/s/368916/
+- acs272 (CC-BY-4.0): 1 recording(s); https://freesound.org/s/535337/
+- adda_records (CC-BY-3.0): 2 recording(s); https://freesound.org/s/519975/, https://freesound.org/s/519976/
+- AderuMoro (CC-BY-4.0): 2 recording(s); https://freesound.org/s/213289/, https://freesound.org/s/238445/
+- AderuMoro (CC-BY-3.0): 2 recording(s); https://freesound.org/s/213292/ (FSD50K), https://freesound.org/s/238432/ (FSD50K)
+- adough1 (CC-BY-3.0): 7 recording(s); https://freesound.org/s/134872/, https://freesound.org/s/134873/, https://freesound.org/s/134875/, https://freesound.org/s/134884/, https://freesound.org/s/134885/
+- aesqe (CC-BY-3.0): 1 recording(s); https://freesound.org/s/140244/
+- Aesterial-Arts (CC-BY-4.0): 3 recording(s); https://freesound.org/s/633835/, https://freesound.org/s/633893/, https://freesound.org/s/633908/
+- afterguard (CC-BY-3.0): 1 recording(s); https://freesound.org/s/43789/
+- AGFX (CC-BY-3.0): 1 recording(s); https://freesound.org/s/43381/
+- aguasonic (CC-BY-3.0): 1 recording(s); https://freesound.org/s/112558/
+- aguasonic (CC-BY-4.0): 1 recording(s); https://freesound.org/s/89716/
+- Aiwha (CC-BY-3.0): 3 recording(s); https://freesound.org/s/190027/, https://freesound.org/s/250705/, https://freesound.org/s/250715/
+- Aiwha (CC-BY-4.0): 1 recording(s); https://freesound.org/s/250697/
+- AJFiorini317 (CC-BY-3.0): 3 recording(s); https://freesound.org/s/218406/
+- ajkerekes (CC-BY-3.0): 1 recording(s); https://freesound.org/s/175426/
+- AlbertTrepat (CC-BY-3.0): 1 recording(s); https://freesound.org/s/222533/
+- aleksnascimento (CC-BY-3.0): 1 recording(s); https://freesound.org/s/161195/
+- AlexMurphy53 (CC-BY-4.0): 3 recording(s); https://freesound.org/s/542057/, https://freesound.org/s/542061/, https://freesound.org/s/580432/
+- alexyquest42 (CC-BY-4.0): 7 recording(s); https://freesound.org/s/630446/, https://freesound.org/s/630447/, https://freesound.org/s/630453/, https://freesound.org/s/630478/
+- alfrodou (CC-BY-4.0): 1 recording(s); https://freesound.org/people/alfrodou/sound/405339/
+- alien_s (CC-BY-3.0): 1 recording(s); https://freesound.org/s/170891/
+- AlienXXX (CC-BY-4.0): 9 recording(s); https://freesound.org/s/174988/, https://freesound.org/s/198803/, https://freesound.org/s/198804/, https://freesound.org/s/198813/, https://freesound.org/s/347752/ ...
+- AlienXXX (CC-BY-3.0): 3 recording(s); https://freesound.org/s/132411/, https://freesound.org/s/350979/
+- alirabiei (CC-BY-4.0): 1 recording(s); https://freesound.org/s/491824/
+- Allen2001 (CC-BY-3.0): 3 recording(s); https://freesound.org/s/595095/, https://freesound.org/s/595099/, https://freesound.org/s/595107/
+- alukahn (CC-BY-3.0): 1 recording(s); https://freesound.org/people/alukahn/sound/144140/
+- ancorapazzo (CC-BY-3.0): 2 recording(s); https://freesound.org/s/181612/, https://freesound.org/s/181633/
+- andersmmg (CC-BY-4.0): 4 recording(s); https://freesound.org/s/516312/, https://freesound.org/s/516313/, https://freesound.org/s/517323/
+- andre.nascimento (CC-BY-4.0): 1 recording(s); https://freesound.org/s/51460/
+- Angel_Perez_Grandi (CC-BY-4.0): 1 recording(s); https://freesound.org/s/49805/
+- Anton (CC-BY-3.0): 3 recording(s); https://freesound.org/s/15340/, https://freesound.org/s/6231/, https://freesound.org/s/6232/
+- apolloaiello (CC-BY-3.0): 2 recording(s); https://freesound.org/s/333910/
+- ariat (CC-BY-3.0): 3 recording(s); https://freesound.org/s/164781/, https://freesound.org/s/164786/, https://freesound.org/s/164789/
+- arndklotz (CC-BY-3.0): 1 recording(s); https://freesound.org/s/42959/
+- aropson (CC-BY-3.0): 1 recording(s); https://freesound.org/s/429168/
+- arundasstp (CC-BY-3.0): 1 recording(s); https://freesound.org/s/403889/
+- ASKlee (CC-BY-3.0): 1 recording(s); https://freesound.org/s/334930/
+- Asparagus_P (CC-BY-3.0): 2 recording(s); https://freesound.org/people/Asparagus_P/sound/33340/, https://freesound.org/s/342301/
+- Astounded (CC-BY-4.0): 1 recording(s); https://freesound.org/s/520602/
+- atha89 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/79052/
+- atomwrath (CC-BY-3.0): 1 recording(s); https://freesound.org/s/56579/
+- Augdog (CC-BY-3.0): 4 recording(s); https://freesound.org/s/198434/, https://freesound.org/s/210195/, https://freesound.org/s/210210/
+- Australopithecusman (CC-BY-4.0): 2 recording(s); https://freesound.org/s/388891/
+- Australopithecusman (CC-BY-3.0): 1 recording(s); https://freesound.org/s/388912/
+- avajoliec (CC-BY-4.0): 2 recording(s); https://freesound.org/s/612889/
+- avakas (CC-BY-3.0): 3 recording(s); https://freesound.org/s/144121/, https://freesound.org/s/172361/, https://freesound.org/s/172364/
+- avakas (CC-BY-4.0): 4 recording(s); https://freesound.org/s/172360/, https://freesound.org/s/172362/, https://freesound.org/s/187113/, https://freesound.org/s/187117/
+- Aysonny (CC-BY-3.0): 1 recording(s); https://freesound.org/s/414422/
+- AzureCui (CC-BY-3.0): 1 recording(s); https://freesound.org/s/404533/
+- BathroomCrooner (CC-BY-4.0): 2 recording(s); https://freesound.org/s/245193/
+- bcimmet (CC-BY-3.0): 1 recording(s); https://freesound.org/s/218988/
+- be-steele (CC-BY-3.0): 3 recording(s); https://freesound.org/s/128026/, https://freesound.org/s/128028/, https://freesound.org/s/128035/
+- Benboncan (CC-BY-4.0): 15 recording(s); https://freesound.org/s/60647/, https://freesound.org/s/60648/, https://freesound.org/s/60649/, https://freesound.org/s/61278/, https://freesound.org/s/64397/ ...
+- Benboncan (CC-BY-3.0): 8 recording(s); https://freesound.org/s/131976/, https://freesound.org/s/63831/, https://freesound.org/s/74688/, https://freesound.org/s/74689/, https://freesound.org/s/74690/ ...
+- bencarey (CC-BY-3.0): 1 recording(s); https://freesound.org/s/248199/
+- Benjamin152 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/445148/
+- bennstir (CC-BY-4.0): 1 recording(s); https://freesound.org/people/bennstir/sound/81573/
+- bennstir (CC-BY-3.0): 2 recording(s); https://freesound.org/s/80928/, https://freesound.org/s/81280/
+- beskhu (CC-BY-4.0): 1 recording(s); https://freesound.org/s/70612/
+- beskhu (CC-BY-3.0): 1 recording(s); https://freesound.org/s/70337/
+- bewagne (CC-BY-3.0): 2 recording(s); https://freesound.org/s/187617/
+- BGS117 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/542715/
+- bhanco3 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/231534/
+- bigmanjoe (CC-BY-3.0): 1 recording(s); https://freesound.org/s/426571/
+- billox30 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/391976/ (FSD50K)
+- Bluesy1905 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/349322/
+- bmccoy2 (CC-BY-4.0): 1 recording(s); https://freesound.org/people/bmccoy2/sound/197487/
+- bmcken (CC-BY-3.0): 2 recording(s); https://freesound.org/s/118192/
+- BobbyLee (CC-BY-3.0): 1 recording(s); https://freesound.org/s/517170/
+- bohara2000 (CC-BY-4.0): 1 recording(s); https://freesound.org/s/151294/
+- BoilingSand (CC-BY-3.0): 2 recording(s); https://freesound.org/s/49711/, https://freesound.org/s/49778/
+- Bram (CC-BY-3.0): 2 recording(s); https://freesound.org/s/9229/, https://freesound.org/s/9231/
+- brendan89 (CC-BY-3.0): 2 recording(s); https://freesound.org/s/321552/, https://freesound.org/s/321555/
+- BruceFenn_190335 (CC-BY-3.0): 2 recording(s); https://freesound.org/s/541122/, https://freesound.org/s/541329/
+- bryanongsounds (CC-BY-3.0): 1 recording(s); https://freesound.org/s/411595/
+- bspiller5 (CC-BY-3.0): 2 recording(s); https://freesound.org/s/180252/, https://freesound.org/s/180274/
+- btherad2000 (CC-BY-4.0): 2 recording(s); https://freesound.org/s/328028/, https://freesound.org/s/328047/
+- btherad2000 (CC-BY-3.0): 2 recording(s); https://freesound.org/s/328032/, https://freesound.org/s/328043/
+- bulbastre (CC-BY-4.0): 10 recording(s); https://freesound.org/s/103974/, https://freesound.org/s/103989/, https://freesound.org/s/103991/, https://freesound.org/s/126910/, https://freesound.org/s/126913/ ...
+- bulbastre (CC-BY-3.0): 3 recording(s); https://freesound.org/s/103992/, https://freesound.org/s/126984/, https://freesound.org/s/126988/
+- byjoshberry (CC-BY-3.0): 2 recording(s); https://freesound.org/people/byjoshberry/sound/435669/, https://freesound.org/people/byjoshberry/sound/460345/
+- byronabadia (CC-BY-3.0): 1 recording(s); https://freesound.org/s/412524/
+- CakeBrawl (CC-BY-4.0): 1 recording(s); https://freesound.org/people/CakeBrawl/sound/253342/
+- calebowenw (CC-BY-3.0): 1 recording(s); https://freesound.org/s/215980/
+- camalbio (CC-BY-3.0): 1 recording(s); https://freesound.org/s/74521/
+- cameronmusic (CC-BY-3.0): 1 recording(s); https://freesound.org/s/138399/
+- CameronPheiffer (CC-BY-3.0): 1 recording(s); https://freesound.org/s/443317/
+- captainvince (CC-BY-3.0): 1 recording(s); https://freesound.org/s/223553/
+- cdangels (CC-BY-4.0): 1 recording(s); https://freesound.org/people/cdangels/sound/403217/
+- cdangels (CC-BY-3.0): 1 recording(s); https://freesound.org/s/403214/
+- cdrk (CC-BY-4.0): 1 recording(s); https://freesound.org/s/495485/ (freesound-laion-640k)
+- ceberation (CC-BY-3.0): 2 recording(s); https://freesound.org/s/235514/
+- cemagar (CC-BY-3.0): 2 recording(s); https://freesound.org/s/120341/
+- Cerezaflotante (CC-BY-3.0): 2 recording(s); https://freesound.org/s/214007/
+- CGEffex (CC-BY-4.0): 20 recording(s); https://freesound.org/s/107004/, https://freesound.org/s/121900/ (freesound-laion-640k), https://freesound.org/s/85658/, https://freesound.org/s/85659/, https://freesound.org/s/85666/ ...
+- CGEffex (CC-BY-3.0): 2 recording(s); https://freesound.org/s/101961/, https://freesound.org/s/96621/
+- Ch0cchi (CC-BY-3.0): 2 recording(s); https://freesound.org/s/15292/, https://freesound.org/s/18615/
+- ChamoneSteyn (CC-BY-4.0): 2 recording(s); https://freesound.org/s/542221/
+- Charel Sytze (CC-BY-3.0): 2 recording(s); https://freesound.org/s/22939/
+- ChazzRavenelle (CC-BY-3.0): 1 recording(s); https://freesound.org/s/421033/
+- ChazzRavenelle (CC-BY-4.0): 1 recording(s); https://freesound.org/s/421847/
+- Cheeseheadburger (CC-BY-3.0): 1 recording(s); https://freesound.org/s/141515/
+- chevy1976 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/338299/
+- Chilsville (CC-BY-3.0): 1 recording(s); https://freesound.org/s/571907/
+- ChrisReierson (CC-BY-4.0): 2 recording(s); https://freesound.org/s/383982/, https://freesound.org/s/383989/
+- Christoff45 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/106020/
+- Cigaro30 (CC-BY-4.0): 2 recording(s); https://freesound.org/s/420935/, https://freesound.org/s/420936/
+- CineBites (CC-BY-3.0): 1 recording(s); https://freesound.org/s/546509/ (freesound-laion-640k)
+- cjfilmmaker (CC-BY-3.0): 7 recording(s); https://freesound.org/s/328317/, https://freesound.org/s/328319/, https://freesound.org/s/328324/, https://freesound.org/s/328330/, https://freesound.org/s/328343/
+- ckjzam (CC-BY-4.0): 2 recording(s); https://freesound.org/s/421630/
+- Claire.H (CC-BY-3.0): 1 recording(s); https://freesound.org/s/182348/
+- clammyhands (CC-BY-3.0): 1 recording(s); https://freesound.org/s/20083/
+- Cllari (CC-BY-3.0): 2 recording(s); https://freesound.org/s/445570/, https://freesound.org/s/445616/
+- Cmart94 (CC-BY-4.0): 1 recording(s); https://freesound.org/people/Cmart94/sound/518175/
+- cmusounddesign (CC-BY-3.0): 7 recording(s); https://freesound.org/s/126297/, https://freesound.org/s/71896/, https://freesound.org/s/71908/, https://freesound.org/s/72024/, https://freesound.org/s/72030/ ...
+- coldwellw (CC-BY-3.0): 2 recording(s); https://freesound.org/s/172746/, https://freesound.org/s/172759/
+- comadjinn (CC-BY-3.0): 1 recording(s); https://freesound.org/s/125178/
+- confusion_music (CC-BY-3.0): 3 recording(s); https://freesound.org/people/confusion_music/sound/103433/, https://freesound.org/s/103412/, https://freesound.org/s/103442/
+- Coolshows101sound (CC-BY-3.0): 1 recording(s); https://freesound.org/s/412125/
+- copyc4t (CC-BY-4.0): 1 recording(s); https://freesound.org/s/235655/
+- cornodrig (CC-BY-3.0): 1 recording(s); https://freesound.org/s/76133/
+- corpocracy (CC-BY-3.0): 1 recording(s); https://freesound.org/s/403355/
+- Corruptinator (CC-BY-4.0): 3 recording(s); https://freesound.org/s/456301/, https://freesound.org/s/456310/, https://freesound.org/s/456311/
+- Corsica_S (CC-BY-3.0): 7 recording(s); https://freesound.org/s/103955/, https://freesound.org/s/184895/, https://freesound.org/s/22627/ (FSD50K), https://freesound.org/s/24243/, https://freesound.org/s/53240/ (FSD50K) ...
+- CosmicD (CC-BY-3.0): 2 recording(s); https://freesound.org/s/132996/, https://freesound.org/s/93023/ (FSD50K)
+- CosmicEmbers (CC-BY-3.0): 6 recording(s); https://freesound.org/s/160739/, https://freesound.org/s/160741/, https://freesound.org/s/160742/, https://freesound.org/s/160756/, https://freesound.org/s/387478/ ...
+- costaipsa (CC-BY-4.0): 1 recording(s); https://freesound.org/s/114021/
+- Crater RF (CC-BY-3.0): 2 recording(s); https://freesound.org/s/207962/, https://freesound.org/s/207963/
+- crattray1997 (CC-BY-4.0): 2 recording(s); https://freesound.org/s/574721/
+- Craxic (CC-BY-3.0): 1 recording(s); https://freesound.org/s/204687/
+- crazymonke9 (CC-BY-3.0): 3 recording(s); https://freesound.org/s/418106/, https://freesound.org/s/418108/, https://freesound.org/s/423823/
+- crazymonke9 (CC-BY-4.0): 1 recording(s); https://freesound.org/s/423830/
+- crz1990 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/135903/
+- csaszi (CC-BY-3.0): 2 recording(s); https://freesound.org/s/252769/, https://freesound.org/s/252841/
+- CTCollab (CC-BY-3.0): 2 recording(s); https://freesound.org/s/223607/, https://freesound.org/s/223610/
+- CthulhuIsComing (CC-BY-3.0): 1 recording(s); https://freesound.org/s/178149/
+- CUDenverSound (CC-BY-4.0): 1 recording(s); https://freesound.org/s/486924/
+- CUeckermann (CC-BY-3.0): 1 recording(s); https://freesound.org/s/444827/
+- CWBudde (CC-BY-3.0): 1 recording(s); https://freesound.org/s/31332/
+- D W (CC-BY-3.0): 15 recording(s); https://freesound.org/s/140375/, https://freesound.org/s/144218/, https://freesound.org/s/144226/, https://freesound.org/s/145032/, https://freesound.org/s/151572/ ...
+- daenerys (CC-BY-3.0): 2 recording(s); https://freesound.org/s/260710/, https://freesound.org/s/260720/
+- Daimon-zero (CC-BY-4.0): 1 recording(s); https://freesound.org/s/203139/
+- Dan_AudioFile (CC-BY-4.0): 4 recording(s); https://freesound.org/people/Dan_AudioFile/sound/592396/, https://freesound.org/people/Dan_AudioFile/sound/592397/, https://freesound.org/people/Dan_AudioFile/sound/592405/, https://freesound.org/people/Dan_AudioFile/sound/592410/
+- DanGasior (CC-BY-3.0): 1 recording(s); https://freesound.org/s/262947/
+- Danielardot (CC-BY-4.0): 4 recording(s); https://freesound.org/s/608258/
+- DanielMarais (CC-BY-4.0): 2 recording(s); https://freesound.org/s/492592/
+- Daniramo5 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/469247/
+- DANMITCH3LL (CC-BY-3.0): 1 recording(s); https://freesound.org/s/217854/
+- DasDeer (CC-BY-4.0): 4 recording(s); https://freesound.org/s/161810/, https://freesound.org/s/167312/, https://freesound.org/s/167313/, https://freesound.org/s/167315/
+- DasDeer (CC-BY-3.0): 1 recording(s); https://freesound.org/s/161814/
+- daveincamas (CC-BY-4.0): 2 recording(s); https://freesound.org/s/44233/, https://freesound.org/s/44245/
+- daveincamas (CC-BY-3.0): 2 recording(s); https://freesound.org/s/25591/, https://freesound.org/s/32511/
+- davidferoli (CC-BY-3.0): 6 recording(s); https://freesound.org/s/190657/, https://freesound.org/s/190661/, https://freesound.org/s/190674/, https://freesound.org/s/190675/
+- davilca (CC-BY-3.0): 1 recording(s); https://freesound.org/s/158199/
+- day-garwood (CC-BY-3.0): 1 recording(s); https://freesound.org/s/619282/ (freesound-laion-640k)
+- ddohler (CC-BY-3.0): 2 recording(s); https://freesound.org/s/34254/, https://freesound.org/s/9098/
+- deerstalking (CC-BY-3.0): 1 recording(s); https://freesound.org/s/329839/
+- DeeSpair (CC-BY-3.0): 1 recording(s); https://freesound.org/s/177226/
+- deleted_user_133379 (CC-BY-3.0): 2 recording(s); https://freesound.org/s/22862/, https://freesound.org/s/22863/
+- deleted_user_3720673 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/209666/
+- deleted_user_4401185 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/241739/
+- deleted_user_44129 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/124655/
+- deleted_user_877451 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/66113/
+- DelonOW (CC-BY-4.0): 1 recording(s); https://freesound.org/s/491043/
+- delphidebrain (CC-BY-3.0): 5 recording(s); https://freesound.org/s/46314/, https://freesound.org/s/46321/, https://freesound.org/s/46324/, https://freesound.org/s/46326/, https://freesound.org/s/46328/
+- dermotte (CC-BY-3.0): 1 recording(s); https://freesound.org/s/160674/
+- dersuperanton (CC-BY-3.0): 7 recording(s); https://freesound.org/people/dersuperanton/sound/433723/, https://freesound.org/s/433698/, https://freesound.org/s/434458/, https://freesound.org/s/434473/, https://freesound.org/s/434478/ ...
+- desdur (CC-BY-3.0): 1 recording(s); https://freesound.org/s/347708/
+- destin_yyy (CC-BY-4.0): 4 recording(s); https://freesound.org/s/586503/, https://freesound.org/s/586506/
+- dheming (CC-BY-4.0): 2 recording(s); https://freesound.org/s/174066/, https://freesound.org/s/174068/
+- dheming (CC-BY-3.0): 2 recording(s); https://freesound.org/s/197447/, https://freesound.org/s/240980/
+- diammati (CC-BY-3.0): 2 recording(s); https://freesound.org/s/534979/
+- dibko (CC-BY-4.0): 4 recording(s); https://freesound.org/s/614208/, https://freesound.org/s/614209/, https://freesound.org/s/623000/
+- digifishmusic (CC-BY-4.0): 5 recording(s); https://freesound.org/people/digifishmusic/sound/30372/, https://freesound.org/people/digifishmusic/sound/33391/, https://freesound.org/s/41510/, https://freesound.org/s/43781/, https://freesound.org/s/59467/
+- digifishmusic (CC-BY-3.0): 2 recording(s); https://freesound.org/s/21762/, https://freesound.org/s/57324/
+- DillonNaidoo (CC-BY-3.0): 1 recording(s); https://freesound.org/s/543314/
+- DiscordantScraps (CC-BY-4.0): 1 recording(s); https://freesound.org/s/625986/
+- Dizzy Banjo (CC-BY-3.0): 5 recording(s); https://freesound.org/s/346786/, https://freesound.org/s/346790/, https://freesound.org/s/346803/, https://freesound.org/s/346808/ (FSD50K), https://freesound.org/s/346811/
+- DJ Burnham (CC-BY-3.0): 2 recording(s); https://freesound.org/s/67423/, https://freesound.org/s/67424/
+- djahren (CC-BY-4.0): 1 recording(s); https://freesound.org/s/84801/
+- DjDust (CC-BY-3.0): 1 recording(s); https://freesound.org/s/267530/
+- djfroyd (CC-BY-3.0): 1 recording(s); https://freesound.org/s/376526/
+- dkustic (CC-BY-3.0): 4 recording(s); https://freesound.org/s/377058/ (FSD50K), https://freesound.org/s/56289/, https://freesound.org/s/58342/
+- dmadridp (CC-BY-3.0): 1 recording(s); https://freesound.org/s/233462/
+- DN_KP (CC-BY-3.0): 1 recording(s); https://freesound.org/s/117926/
+- dnlburnett (CC-BY-3.0): 3 recording(s); https://freesound.org/people/dnlburnett/sound/336269/, https://freesound.org/s/336272/
+- dobroide (CC-BY-4.0): 21 recording(s); https://freesound.org/people/dobroide/sound/102873/, https://freesound.org/people/dobroide/sound/172735/, https://freesound.org/people/dobroide/sound/18455/, https://freesound.org/people/dobroide/sound/31884/, https://freesound.org/s/17511/ ...
+- dobroide (CC-BY-3.0): 30 recording(s); https://freesound.org/s/101319/ (FSD50K), https://freesound.org/s/102847/ (FSD50K), https://freesound.org/s/11482/, https://freesound.org/s/120582/, https://freesound.org/s/124184/ ...
+- Doctor_Jekyll (CC-BY-4.0): 2 recording(s); https://freesound.org/s/254062/, https://freesound.org/s/254064/
+- Dodgy C (CC-BY-3.0): 1 recording(s); https://freesound.org/s/60557/
+- Dpoggioli (CC-BY-4.0): 1 recording(s); https://freesound.org/people/Dpoggioli/sound/317269/
+- DrinkingWindGames (CC-BY-4.0): 1 recording(s); https://freesound.org/s/572953/
+- DrMinky (CC-BY-4.0): 1 recording(s); https://freesound.org/s/174435/
+- DrZoom (CC-BY-3.0): 1 recording(s); https://freesound.org/s/155510/
+- duuraine (CC-BY-3.0): 1 recording(s); https://freesound.org/s/327852/
+- dwightsabeast (CC-BY-3.0): 1 recording(s); https://freesound.org/people/dwightsabeast/sound/515947/
+- DWOBoyle (CC-BY-3.0): 17 recording(s); https://freesound.org/people/DWOBoyle/sound/449325/, https://freesound.org/s/145035/, https://freesound.org/s/145710/, https://freesound.org/s/146174/, https://freesound.org/s/146984/ ...
+- dycmaster (CC-BY-3.0): 1 recording(s); https://freesound.org/people/dycmaster/sound/368211/
+- dyco718 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/130980/
+- Dymewiz (CC-BY-3.0): 4 recording(s); https://freesound.org/s/111105/, https://freesound.org/s/111108/, https://freesound.org/s/111112/, https://freesound.org/s/131020/
+- Dynamicell (CC-BY-3.0): 1 recording(s); https://freesound.org/s/17836/
+- eardeer (CC-BY-4.0): 4 recording(s); https://freesound.org/s/337398/, https://freesound.org/s/337608/, https://freesound.org/s/378948/, https://freesound.org/s/379572/
+- eardeer (CC-BY-3.0): 2 recording(s); https://freesound.org/s/337372/, https://freesound.org/s/402010/
+- earthsounds (CC-BY-3.0): 3 recording(s); https://freesound.org/s/101474/, https://freesound.org/s/99579/
+- ecodios (CC-BY-3.0): 3 recording(s); https://freesound.org/s/119978/, https://freesound.org/s/119988/
+- edbles (CC-BY-3.0): 2 recording(s); https://freesound.org/people/edbles/sound/100857/, https://freesound.org/s/112254/ (FSD50K)
+- Edelhanie (CC-BY-4.0): 1 recording(s); https://freesound.org/s/594589/
+- EdgardEdition (CC-BY-3.0): 1 recording(s); https://freesound.org/s/114018/
+- Ediecz (CC-BY-3.0): 1 recording(s); https://freesound.org/s/245908/
+- eduardfrigola (CC-BY-3.0): 1 recording(s); https://freesound.org/s/233233/
+- edwin_p_manchester (CC-BY-3.0): 1 recording(s); https://freesound.org/s/1856/
+- Eelke (CC-BY-3.0): 8 recording(s); https://freesound.org/s/176176/, https://freesound.org/s/176177/, https://freesound.org/s/266650/, https://freesound.org/s/387195/
+- Eelke (CC-BY-4.0): 1 recording(s); https://freesound.org/s/478088/
+- EFlexTheSoundDesigner (CC-BY-3.0): 3 recording(s); https://freesound.org/s/370219/, https://freesound.org/s/372230/, https://freesound.org/s/378204/
+- ejgvibes (CC-BY-3.0): 1 recording(s); https://freesound.org/s/198463/ (FSD50K)
+- eliasheuninck (CC-BY-4.0): 1 recording(s); https://freesound.org/people/eliasheuninck/sound/170848/
+- ellenmentor (CC-BY-3.0): 2 recording(s); https://freesound.org/s/395238/
+- elvish_paisley (CC-BY-3.0): 1 recording(s); https://freesound.org/s/164078/
+- emileb (CC-BY-3.0): 1 recording(s); https://freesound.org/s/96703/
+- emilia (CC-BY-3.0): 1 recording(s); https://freesound.org/s/76095/
+- EminYILDIRIM (CC-BY-4.0): 12 recording(s); https://freesound.org/s/537064/, https://freesound.org/s/538700/, https://freesound.org/s/538703/, https://freesound.org/s/540300/, https://freesound.org/s/540828/ ...
+- EmmaB19 (CC-BY-3.0): 2 recording(s); https://freesound.org/s/367177/, https://freesound.org/s/367181/
+- empraetorius (CC-BY-3.0): 3 recording(s); https://freesound.org/s/201253/, https://freesound.org/s/201256/, https://freesound.org/s/201259/
+- enginesoundman (CC-BY-3.0): 3 recording(s); https://freesound.org/s/540808/, https://freesound.org/s/578901/
+- Envywolf (CC-BY-3.0): 1 recording(s); https://freesound.org/s/392801/ (FSD50K)
+- Erbsland-Music (CC-BY-4.0): 1 recording(s); https://freesound.org/people/Erbsland-Music/sound/185990/
+- eren_klck (CC-BY-3.0): 1 recording(s); https://freesound.org/s/565581/
+- ERH (CC-BY-3.0): 1 recording(s); https://freesound.org/s/32298/
+- erikschenkel (CC-BY-3.0): 1 recording(s); https://freesound.org/s/257916/
+- ermfilm (CC-BY-3.0): 2 recording(s); https://freesound.org/people/ermfilm/sound/141700/, https://freesound.org/s/162431/
+- escortmarius (CC-BY-4.0): 1 recording(s); https://freesound.org/s/172869/
+- etienne.leplumey (CC-BY-3.0): 1 recording(s); https://freesound.org/s/554300/
+- EverHeat (CC-BY-3.0): 5 recording(s); https://freesound.org/s/205550/, https://freesound.org/s/205553/, https://freesound.org/s/205556/, https://freesound.org/s/208746/, https://freesound.org/s/208749/
+- everythingsounds (CC-BY-4.0): 2 recording(s); https://freesound.org/people/everythingsounds/sound/602903/, https://freesound.org/s/628314/
+- exe2be (CC-BY-4.0): 1 recording(s); https://freesound.org/s/512739/
+- exert.com.au (CC-BY-3.0): 1 recording(s); https://freesound.org/s/88570/
+- extrafonia (CC-BY-3.0): 1 recording(s); https://freesound.org/s/198612/ (FSD50K)
+- F.M.Audio (CC-BY-4.0): 14 recording(s); https://freesound.org/s/547735/, https://freesound.org/s/552049/, https://freesound.org/s/552052/, https://freesound.org/s/552053/, https://freesound.org/s/552057/ ...
+- f4ngy (CC-BY-4.0): 1 recording(s); https://freesound.org/s/240788/
+- FairhavenCollection (CC-BY-3.0): 1 recording(s); https://freesound.org/s/349349/
+- FallujahQc (CC-BY-3.0): 2 recording(s); https://freesound.org/s/403162/, https://freesound.org/s/403165/
+- fastson (CC-BY-3.0): 3 recording(s); https://freesound.org/s/399065/, https://freesound.org/s/51206/, https://freesound.org/s/99694/
+- felipe.padilla27 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/558674/
+- FiveBrosStopMosYT (CC-BY-4.0): 5 recording(s); https://freesound.org/s/533358/, https://freesound.org/s/533359/, https://freesound.org/s/533360/, https://freesound.org/s/533361/, https://freesound.org/s/533362/
+- flarn2006 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/145492/
+- ForAiur84 (CC-BY-3.0): 3 recording(s); https://freesound.org/s/439345/, https://freesound.org/s/439346/, https://freesound.org/s/439351/
+- formerfro (CC-BY-3.0): 1 recording(s); https://freesound.org/s/267302/
+- FREE_SOUND_ENTERTAINMENT (CC-BY-3.0): 1 recording(s); https://freesound.org/s/561992/
+- Freed (CC-BY-3.0): 1 recording(s); https://freesound.org/s/19695/ (FSD50K)
+- FreqMan (CC-BY-4.0): 11 recording(s); https://freesound.org/people/FreqMan/sound/19850/, https://freesound.org/s/20806/, https://freesound.org/s/20808/, https://freesound.org/s/25725/, https://freesound.org/s/25746/ ...
+- FreqMan (CC-BY-3.0): 4 recording(s); https://freesound.org/s/20069/ (FSD50K), https://freesound.org/s/31357/ (FSD50K), https://freesound.org/s/31358/ (FSD50K), https://freesound.org/s/31371/
+- fresco (CC-BY-3.0): 3 recording(s); https://freesound.org/s/34521/, https://freesound.org/s/35617/, https://freesound.org/s/48933/
+- FrosswireVis (CC-BY-3.0): 2 recording(s); https://freesound.org/s/448518/
+- FST180081 (CC-BY-4.0): 5 recording(s); https://freesound.org/s/441811/, https://freesound.org/s/441812/
+- g_lowing (CC-BY-3.0): 1 recording(s); https://freesound.org/people/g_lowing/sound/84423/
+- gabirel (CC-BY-3.0): 1 recording(s); https://freesound.org/s/369246/
+- gaby7129 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/238764/
+- gadzooks (CC-BY-3.0): 2 recording(s); https://freesound.org/people/gadzooks/sound/20737/, https://freesound.org/s/342721/
+- GameDevC (CC-BY-4.0): 1 recording(s); https://freesound.org/s/422833/
+- Garuda1982 (CC-BY-4.0): 10 recording(s); https://freesound.org/s/523824/, https://freesound.org/s/543211/, https://freesound.org/s/556323/, https://freesound.org/s/558800/, https://freesound.org/s/561800/ ...
+- Gausstronomic (CC-BY-3.0): 1 recording(s); https://freesound.org/people/Gausstronomic/sound/207349/
+- GB01 (CC-BY-4.0): 1 recording(s); https://freesound.org/s/150300/
+- gblanke (CC-BY-3.0): 1 recording(s); https://freesound.org/s/265289/
+- gelo_papas (CC-BY-3.0): 2 recording(s); https://freesound.org/s/47050/, https://freesound.org/s/52344/
+- geodylabs (CC-BY-3.0): 4 recording(s); https://freesound.org/people/geodylabs/sound/122798/, https://freesound.org/people/geodylabs/sound/122799/, https://freesound.org/people/geodylabs/sound/122821/, https://freesound.org/s/122814/
+- GeoffAturax (CC-BY-4.0): 1 recording(s); https://freesound.org/s/518780/
+- Georgeantoniv (CC-BY-3.0): 1 recording(s); https://freesound.org/s/169587/
+- GeorgeHopkins (CC-BY-4.0): 1 recording(s); https://freesound.org/s/537237/
+- georra43 (CC-BY-3.0): 2 recording(s); https://freesound.org/s/446374/, https://freesound.org/s/446378/
+- gerlod (CC-BY-3.0): 1 recording(s); https://freesound.org/s/186037/
+- GET_Accel (CC-BY-3.0): 2 recording(s); https://freesound.org/s/427227/, https://freesound.org/s/427241/
+- gezortenplotz (CC-BY-3.0): 1 recording(s); https://freesound.org/s/43751/
+- gg3137 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/432435/
+- ghuaster (CC-BY-3.0): 4 recording(s); https://freesound.org/s/569146/, https://freesound.org/s/569147/, https://freesound.org/s/569150/
+- gilly11 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/143589/
+- gim-audio (CC-BY-3.0): 1 recording(s); https://freesound.org/s/28645/
+- ginacollecchia (CC-BY-3.0): 5 recording(s); https://freesound.org/s/208661/, https://freesound.org/s/208662/, https://freesound.org/s/208678/
+- gingersnap9900 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/218435/
+- GioMilko (CC-BY-3.0): 1 recording(s); https://freesound.org/s/377071/
+- GiovanniProvenzale (CC-BY-4.0): 3 recording(s); https://freesound.org/people/GiovanniProvenzale/sound/237173/, https://freesound.org/people/GiovanniProvenzale/sound/237174/, https://freesound.org/people/GiovanniProvenzale/sound/474486/
+- gmtechb (CC-BY-3.0): 2 recording(s); https://freesound.org/s/49158/, https://freesound.org/s/49164/
+- GowlerMusic (CC-BY-3.0): 1 recording(s); https://freesound.org/s/264863/ (FSD50K)
+- gpenn76 (CC-BY-3.0): 2 recording(s); https://freesound.org/s/235673/
+- Greencouch (CC-BY-3.0): 1 recording(s); https://freesound.org/s/106265/
+- GreenFireSound (CC-BY-3.0): 3 recording(s); https://freesound.org/s/480910/, https://freesound.org/s/484114/
+- GregorQuendel (CC-BY-3.0): 1 recording(s); https://freesound.org/s/422151/
+- GregorQuendel (CC-BY-4.0): 1 recording(s); https://freesound.org/s/481778/
+- griffinjennings (CC-BY-4.0): 1 recording(s); https://freesound.org/s/463972/
+- Grigore (CC-BY-3.0): 1 recording(s); https://freesound.org/s/127110/
+- GuntherDorksen (CC-BY-3.0): 3 recording(s); https://freesound.org/people/GuntherDorksen/sound/328060/, https://freesound.org/s/328069/, https://freesound.org/s/328076/
+- guyburns (CC-BY-3.0): 1 recording(s); https://freesound.org/s/405437/
+- Gvido (CC-BY-3.0): 2 recording(s); https://freesound.org/s/199889/, https://freesound.org/s/338398/
+- Hali_Pinson (CC-BY-3.0): 1 recording(s); https://freesound.org/s/404126/
+- Halleck (CC-BY-3.0): 6 recording(s); https://freesound.org/s/121684/, https://freesound.org/s/121685/, https://freesound.org/s/121739/, https://freesound.org/s/121740/, https://freesound.org/s/121742/
+- Halleck (CC-BY-4.0): 15 recording(s); https://freesound.org/s/121621/, https://freesound.org/s/121634/, https://freesound.org/s/121646/, https://freesound.org/s/121657/, https://freesound.org/s/121659/ ...
+- hannahj40 (CC-BY-3.0): 2 recording(s); https://freesound.org/s/271301/, https://freesound.org/s/271307/
+- harri (CC-BY-4.0): 2 recording(s); https://freesound.org/s/16825/, https://freesound.org/s/16826/
+- harrietniamh (CC-BY-4.0): 1 recording(s); https://freesound.org/s/400124/
+- harrietniamh (CC-BY-3.0): 1 recording(s); https://freesound.org/s/400096/
+- harrygeeves (CC-BY-3.0): 2 recording(s); https://freesound.org/s/399907/, https://freesound.org/s/399912/
+- harveyjnz (CC-BY-4.0): 1 recording(s); https://freesound.org/s/360378/
+- harveyjnz (CC-BY-3.0): 3 recording(s); https://freesound.org/s/359142/, https://freesound.org/s/359143/
+- hasbrouck (CC-BY-3.0): 3 recording(s); https://freesound.org/s/221708/, https://freesound.org/s/221714/, https://freesound.org/s/221722/
+- hdrck16 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/135003/
+- heptor (CC-BY-3.0): 1 recording(s); https://freesound.org/s/156435/
+- HeraclitoPD (CC-BY-3.0): 1 recording(s); https://freesound.org/s/335016/
+- HerbertBoland (CC-BY-4.0): 4 recording(s); https://freesound.org/s/28297/, https://freesound.org/s/28343/, https://freesound.org/s/28538/, https://freesound.org/s/28541/
+- HerbertBoland (CC-BY-3.0): 5 recording(s); https://freesound.org/s/28303/, https://freesound.org/s/29677/, https://freesound.org/s/29685/, https://freesound.org/s/29690/
+- HexenPaladin (CC-BY-3.0): 2 recording(s); https://freesound.org/s/147831/, https://freesound.org/s/147838/
+- heyim89yearsold (CC-BY-3.0): 1 recording(s); https://freesound.org/s/259974/
+- HolyGhostParty (CC-BY-3.0): 1 recording(s); https://freesound.org/s/71140/
+- Huggy13ear (CC-BY-4.0): 1 recording(s); https://freesound.org/people/Huggy13ear/sound/138957/
+- HughGuiney (CC-BY-4.0): 1 recording(s); https://freesound.org/people/HughGuiney/sound/352832/
+- iainmccurdy (CC-BY-4.0): 1 recording(s); https://freesound.org/s/564798/
+- Iceofdoom (CC-BY-4.0): 1 recording(s); https://freesound.org/s/411085/
+- IceQuake (CC-BY-4.0): 2 recording(s); https://freesound.org/people/IceQuake/sound/435063/, https://freesound.org/people/IceQuake/sound/435064/
+- idepe (CC-BY-3.0): 2 recording(s); https://freesound.org/people/idepe/sound/196838/, https://freesound.org/s/196839/
+- IdkMrGarcia (CC-BY-4.0): 1 recording(s); https://freesound.org/s/513468/
+- IENBA (CC-BY-4.0): 1 recording(s); https://freesound.org/s/545684/
+- IFartInUrGeneralDirection (CC-BY-4.0): 2 recording(s); https://freesound.org/people/IFartInUrGeneralDirection/sound/58259/, https://freesound.org/s/66213/
+- IFartInUrGeneralDirection (CC-BY-3.0): 1 recording(s); https://freesound.org/s/46092/ (FSD50K)
+- ignaciomazzuco (CC-BY-3.0): 1 recording(s); https://freesound.org/s/321415/
+- ignotus (CC-BY-3.0): 3 recording(s); https://freesound.org/s/14773/, https://freesound.org/s/84416/, https://freesound.org/s/84418/
+- iimck (CC-BY-3.0): 1 recording(s); https://freesound.org/s/386484/
+- inchadney (CC-BY-4.0): 2 recording(s); https://freesound.org/s/11732/, https://freesound.org/s/21601/
+- inchadney (CC-BY-3.0): 2 recording(s); https://freesound.org/s/169021/, https://freesound.org/s/69527/
+- ingolyrio (CC-BY-3.0): 1 recording(s); https://freesound.org/s/267322/
+- ingsey101 (CC-BY-3.0): 3 recording(s); https://freesound.org/s/50335/
+- InspectorJ (CC-BY-4.0): 10 recording(s); https://freesound.org/people/InspectorJ/sound/415647/, https://freesound.org/s/329601/, https://freesound.org/s/347850/, https://freesound.org/s/352205/, https://freesound.org/s/393877/ ...
+- InspectorJ (CC-BY-3.0): 22 recording(s); https://freesound.org/s/352190/, https://freesound.org/s/352192/, https://freesound.org/s/352193/, https://freesound.org/s/352197/, https://freesound.org/s/394412/ ...
+- Intimidated (CC-BY-3.0): 2 recording(s); https://freesound.org/s/258226/, https://freesound.org/s/37305/
+- IraGladoschuk (CC-BY-4.0): 1 recording(s); https://freesound.org/s/632283/
+- irsf (CC-BY-3.0): 1 recording(s); https://freesound.org/s/529602/
+- Isaac200000 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/181376/
+- IvoryBunker (CC-BY-3.0): 1 recording(s); https://freesound.org/s/234098/
+- J.Zazvurek (CC-BY-4.0): 2 recording(s); https://freesound.org/s/353297/, https://freesound.org/s/353303/
+- JackAmadon (CC-BY-4.0): 3 recording(s); https://freesound.org/s/495920/, https://freesound.org/s/495922/
+- jackjames_tomknevitt (CC-BY-3.0): 1 recording(s); https://freesound.org/s/209481/
+- jacobalcook (CC-BY-3.0): 1 recording(s); https://freesound.org/s/195581/
+- jacobsteel (CC-BY-4.0): 1 recording(s); https://freesound.org/people/jacobsteel/sound/111386/
+- Jagadamba (CC-BY-4.0): 10 recording(s); https://freesound.org/people/Jagadamba/sound/257020/, https://freesound.org/people/Jagadamba/sound/257029/, https://freesound.org/people/Jagadamba/sound/387659/, https://freesound.org/s/255880/, https://freesound.org/s/256685/ ...
+- Jagadamba (CC-BY-3.0): 12 recording(s); https://freesound.org/s/257092/, https://freesound.org/s/257094/, https://freesound.org/s/257101/, https://freesound.org/s/257103/, https://freesound.org/s/258038/ ...
+- jakeh111 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/60853/
+- JakLocke (CC-BY-4.0): 1 recording(s); https://freesound.org/s/261392/
+- jakobthiesen (CC-BY-3.0): 3 recording(s); https://freesound.org/people/jakobthiesen/sound/97929/, https://freesound.org/people/jakobthiesen/sound/98564/, https://freesound.org/s/100495/
+- jameswrowles (CC-BY-4.0): 1 recording(s); https://freesound.org/s/253322/
+- Jamius (CC-BY-3.0): 1 recording(s); https://freesound.org/s/41531/
+- jarekgie (CC-BY-3.0): 1 recording(s); https://freesound.org/people/jarekgie/sound/140436/
+- JasonElrod (CC-BY-3.0): 2 recording(s); https://freesound.org/s/85454/, https://freesound.org/s/85469/
+- Jay_You (CC-BY-3.0): 2 recording(s); https://freesound.org/s/383748/, https://freesound.org/s/384100/
+- Jay_You (CC-BY-4.0): 1 recording(s); https://freesound.org/people/Jay_You/sound/460419/
+- jcbatz (CC-BY-3.0): 2 recording(s); https://freesound.org/s/114236/, https://freesound.org/s/114240/
+- JeffSheep (CC-BY-3.0): 1 recording(s); https://freesound.org/s/399303/
+- JenniferSJF (CC-BY-3.0): 1 recording(s); https://freesound.org/s/343132/
+- jesabat (CC-BY-3.0): 2 recording(s); https://freesound.org/s/119716/, https://freesound.org/s/119737/
+- jgeralyn (CC-BY-3.0): 3 recording(s); https://freesound.org/s/140891/, https://freesound.org/s/140895/, https://freesound.org/s/150948/
+- jgriffie919 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/400174/
+- jimmygu3 (CC-BY-4.0): 1 recording(s); https://freesound.org/people/jimmygu3/sound/369486/
+- jimsim (CC-BY-4.0): 1 recording(s); https://freesound.org/s/147774/
+- jiserte (CC-BY-4.0): 1 recording(s); https://freesound.org/s/190815/
+- jjhouse4 (CC-BY-3.0): 3 recording(s); https://freesound.org/s/197957/, https://freesound.org/s/197989/, https://freesound.org/s/203040/
+- jobro (CC-BY-3.0): 2 recording(s); https://freesound.org/s/185148/, https://freesound.org/s/35458/
+- joedeshon (CC-BY-3.0): 4 recording(s); https://freesound.org/s/117090/, https://freesound.org/s/117643/, https://freesound.org/s/117645/, https://freesound.org/s/78369/
+- joedeshon (CC-BY-4.0): 4 recording(s); https://freesound.org/s/78364/, https://freesound.org/s/78365/
+- JoelAudio (CC-BY-3.0): 1 recording(s); https://freesound.org/s/77691/
+- Joljo (CC-BY-3.0): 1 recording(s); https://freesound.org/s/184681/
+- JonathanTremblay (CC-BY-3.0): 2 recording(s); https://freesound.org/people/JonathanTremblay/sound/254779/, https://freesound.org/s/253402/
+- JoniHeinonen (CC-BY-3.0): 1 recording(s); https://freesound.org/s/169155/
+- Jordishaw (CC-BY-3.0): 2 recording(s); https://freesound.org/s/490803/
+- jorge.garcia (CC-BY-3.0): 6 recording(s); https://freesound.org/s/132944/, https://freesound.org/s/132951/, https://freesound.org/s/132952/, https://freesound.org/s/132963/
+- JorgenJak (CC-BY-3.0): 2 recording(s); https://freesound.org/s/610196/, https://freesound.org/s/610197/
+- jorickhoofd (CC-BY-4.0): 13 recording(s); https://freesound.org/s/160066/, https://freesound.org/s/160067/, https://freesound.org/s/160122/, https://freesound.org/s/160123/, https://freesound.org/s/169550/ ...
+- jorickhoofd (CC-BY-3.0): 5 recording(s); https://freesound.org/s/169547/, https://freesound.org/s/178059/, https://freesound.org/s/178593/, https://freesound.org/s/180301/ (FSD50K), https://freesound.org/s/180313/ (FSD50K)
+- joshenanigans (CC-BY-3.0): 1 recording(s); https://freesound.org/s/128893/ (FSD50K)
+- Jovica (CC-BY-3.0): 2 recording(s); https://freesound.org/s/110848/, https://freesound.org/s/38260/
+- jppi_Stu (CC-BY-3.0): 5 recording(s); https://freesound.org/s/161677/, https://freesound.org/s/161679/, https://freesound.org/s/161684/, https://freesound.org/s/161685/, https://freesound.org/s/204052/
+- jswonger (CC-BY-3.0): 1 recording(s); https://freesound.org/s/47924/
+- jtn191 (CC-BY-4.0): 2 recording(s); https://freesound.org/s/514264/, https://freesound.org/s/514268/
+- juanlopz08 (CC-BY-3.0): 2 recording(s); https://freesound.org/s/389495/, https://freesound.org/s/389502/
+- Julien Nicolas (CC-BY-4.0): 1 recording(s); https://freesound.org/s/133799/
+- junggle (CC-BY-3.0): 7 recording(s); https://freesound.org/s/28875/, https://freesound.org/s/28881/, https://freesound.org/s/29940/, https://freesound.org/s/29943/, https://freesound.org/s/32177/ ...
+- juskiddink (CC-BY-4.0): 6 recording(s); https://freesound.org/s/104793/, https://freesound.org/s/152763/, https://freesound.org/s/157594/, https://freesound.org/s/82358/
+- juskiddink (CC-BY-3.0): 5 recording(s); https://freesound.org/s/114503/, https://freesound.org/s/114521/, https://freesound.org/s/121565/, https://freesound.org/s/65925/, https://freesound.org/s/75105/
+- JustinBW (CC-BY-4.0): 2 recording(s); https://freesound.org/s/70195/, https://freesound.org/s/70198/
+- JustinBW (CC-BY-3.0): 3 recording(s); https://freesound.org/s/70108/, https://freesound.org/s/70111/, https://freesound.org/s/70112/
+- JustInvoke (CC-BY-3.0): 1 recording(s); https://freesound.org/s/446113/
+- jymdavis (CC-BY-3.0): 3 recording(s); https://freesound.org/s/140477/, https://freesound.org/s/140478/
+- jzielke011 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/338089/
+- JZProductions (CC-BY-4.0): 3 recording(s); https://freesound.org/people/JZProductions/sound/147380/, https://freesound.org/s/147382/
+- JZProductions (CC-BY-3.0): 1 recording(s); https://freesound.org/s/147380/
+- K1m218 (CC-BY-4.0): 1 recording(s); https://freesound.org/s/60673/
+- Kalou (CC-BY-4.0): 2 recording(s); https://freesound.org/s/388088/, https://freesound.org/s/388089/
+- KAMARIN (CC-BY-4.0): 1 recording(s); https://freesound.org/s/398467/
+- Katiemullen (CC-BY-3.0): 1 recording(s); https://freesound.org/s/249489/
+- kellyn_lyn (CC-BY-3.0): 1 recording(s); https://freesound.org/s/403378/
+- kentdavies959 (CC-BY-4.0): 1 recording(s); https://freesound.org/s/466662/
+- kernschall (CC-BY-4.0): 1 recording(s); https://freesound.org/s/411105/
+- kessir (CC-BY-3.0): 5 recording(s); https://freesound.org/s/414551/, https://freesound.org/s/414552/
+- kev_durr (CC-BY-4.0): 1 recording(s); https://freesound.org/s/425327/
+- kev_durr (CC-BY-3.0): 1 recording(s); https://freesound.org/s/426209/
+- kevp888 (CC-BY-4.0): 2 recording(s); https://freesound.org/people/kevp888/sound/468438/, https://freesound.org/s/463986/ (freesound-laion-640k)
+- KeyKrusher (CC-BY-3.0): 1 recording(s); https://freesound.org/s/154954/ (FSD50K)
+- kgatto (CC-BY-3.0): 3 recording(s); https://freesound.org/s/240267/, https://freesound.org/s/240273/, https://freesound.org/s/240280/
+- kineticturtle (CC-BY-3.0): 1 recording(s); https://freesound.org/people/kineticturtle/sound/92618/
+- kingof_thelab (CC-BY-3.0): 3 recording(s); https://freesound.org/s/340247/, https://freesound.org/s/340254/, https://freesound.org/s/340255/
+- Kjell Persson (CC-BY-3.0): 1 recording(s); https://freesound.org/s/33457/
+- kklab5050 (CC-BY-3.0): 3 recording(s); https://freesound.org/s/120010/ (FSD50K), https://freesound.org/s/120047/, https://freesound.org/s/120053/
+- klankbeeld (CC-BY-4.0): 6 recording(s); https://freesound.org/people/klankbeeld/sound/256037/, https://freesound.org/s/455172/, https://freesound.org/s/547086/, https://freesound.org/s/547132/, https://freesound.org/s/558198/ ...
+- klankbeeld (CC-BY-3.0): 6 recording(s); https://freesound.org/s/237359/, https://freesound.org/s/257496/, https://freesound.org/s/360455/, https://freesound.org/s/360547/, https://freesound.org/s/395420/ ...
+- Koops (CC-BY-3.0): 1 recording(s); https://freesound.org/s/17874/
+- kwahmah_02 (CC-BY-3.0): 22 recording(s); https://freesound.org/s/245037/, https://freesound.org/s/246327/, https://freesound.org/s/249518/, https://freesound.org/s/249519/, https://freesound.org/s/249520/ ...
+- kwandalist (CC-BY-4.0): 2 recording(s); https://freesound.org/s/368714/, https://freesound.org/s/368718/
+- l0calh05t (CC-BY-3.0): 12 recording(s); https://freesound.org/s/18931/, https://freesound.org/s/18932/, https://freesound.org/s/19009/, https://freesound.org/s/19013/, https://freesound.org/s/19014/ ...
+- laspaziale (CC-BY-3.0): 1 recording(s); https://freesound.org/s/369234/
+- Latranz (CC-BY-3.0): 1 recording(s); https://freesound.org/people/Latranz/sound/369783/
+- Lauren_Wilson (CC-BY-3.0): 4 recording(s); https://freesound.org/s/444721/, https://freesound.org/s/444937/, https://freesound.org/s/445086/, https://freesound.org/s/445091/
+- lawnjelly (CC-BY-3.0): 3 recording(s); https://freesound.org/s/156885/, https://freesound.org/s/156887/
+- ldlibro (CC-BY-3.0): 1 recording(s); https://freesound.org/s/402477/
+- le_abbaye_Noirlac (CC-BY-3.0): 1 recording(s); https://freesound.org/s/129340/
+- leechlights (CC-BY-3.0): 1 recording(s); https://freesound.org/s/180026/
+- lefthandwinnie (CC-BY-3.0): 1 recording(s); https://freesound.org/s/403154/
+- Leoctiurs (CC-BY-3.0): 2 recording(s); https://freesound.org/s/428196/, https://freesound.org/s/428242/
+- leonseptavaux (CC-BY-4.0): 4 recording(s); https://freesound.org/s/384568/, https://freesound.org/s/489575/, https://freesound.org/s/580243/, https://freesound.org/s/580244/
+- Leossom (CC-BY-3.0): 1 recording(s); https://freesound.org/s/185522/
+- lewis100011 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/241833/
+- Lex777 (CC-BY-3.0): 2 recording(s); https://freesound.org/s/235763/, https://freesound.org/s/235765/
+- LG (CC-BY-3.0): 17 recording(s); https://freesound.org/people/LG/sound/67421/, https://freesound.org/s/30476/ (freesound-laion-640k), https://freesound.org/s/72657/, https://freesound.org/s/72666/, https://freesound.org/s/72667/ ...
+- Lhosdir (CC-BY-3.0): 1 recording(s); https://freesound.org/s/266001/
+- Ligidium (CC-BY-3.0): 1 recording(s); https://freesound.org/s/192228/
+- limbo63 (CC-BY-3.0): 2 recording(s); https://freesound.org/s/263605/, https://freesound.org/s/263607/
+- limetoe (CC-BY-3.0): 1 recording(s); https://freesound.org/s/317012/
+- limitedheadroom (CC-BY-3.0): 3 recording(s); https://freesound.org/s/60306/, https://freesound.org/s/60328/, https://freesound.org/s/60335/
+- limwei (CC-BY-3.0): 1 recording(s); https://freesound.org/s/100019/
+- Littleboot (CC-BY-3.0): 1 recording(s); https://freesound.org/s/198087/ (FSD50K)
+- LittleRainySeasons (CC-BY-3.0): 1 recording(s); https://freesound.org/s/338719/ (FSD50K)
+- LittleRobotSoundFactory (CC-BY-3.0): 3 recording(s); https://freesound.org/s/270443/, https://freesound.org/s/276158/, https://freesound.org/s/276170/
+- LoafDV (CC-BY-4.0): 1 recording(s); https://freesound.org/s/94391/
+- Logan_Eason (CC-BY-4.0): 1 recording(s); https://freesound.org/s/520293/
+- loljames (CC-BY-3.0): 1 recording(s); https://freesound.org/people/loljames/sound/97159/
+- lonemonk (CC-BY-3.0): 3 recording(s); https://freesound.org/people/lonemonk/sound/122064/, https://freesound.org/people/lonemonk/sound/185577/, https://freesound.org/s/352386/
+- lostphosphene (CC-BY-3.0): 2 recording(s); https://freesound.org/s/250389/
+- lsprice (CC-BY-3.0): 1 recording(s); https://freesound.org/s/88853/
+- Lubini (CC-BY-3.0): 2 recording(s); https://freesound.org/s/338046/, https://freesound.org/s/338324/
+- luffy (CC-BY-3.0): 5 recording(s); https://freesound.org/s/18315/, https://freesound.org/s/18316/, https://freesound.org/s/18319/, https://freesound.org/s/3536/
+- lukas_p (CC-BY-3.0): 5 recording(s); https://freesound.org/s/268883/, https://freesound.org/s/268884/, https://freesound.org/s/268885/
+- LukeIRL (CC-BY-3.0): 1 recording(s); https://freesound.org/s/62025/
+- LukeIRL (CC-BY-4.0): 2 recording(s); https://freesound.org/people/LukeIRL/sound/61845/, https://freesound.org/s/176105/
+- LukeSharples (CC-BY-3.0): 1 recording(s); https://freesound.org/s/209111/
+- luminadii (CC-BY-3.0): 1 recording(s); https://freesound.org/people/luminadii/sound/336757/
+- lungimahlaresound (CC-BY-3.0): 3 recording(s); https://freesound.org/s/445549/
+- lysander darkstar (CC-BY-3.0): 1 recording(s); https://freesound.org/s/49729/
+- m3fuss (CC-BY-3.0): 1 recording(s); https://freesound.org/s/179392/ (FSD50K)
+- M4D3R0 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/238147/
+- madumcc (CC-BY-3.0): 1 recording(s); https://freesound.org/people/madumcc/sound/178399/
+- magedu (CC-BY-4.0): 2 recording(s); https://freesound.org/s/273975/, https://freesound.org/s/273976/
+- magedu (CC-BY-3.0): 3 recording(s); https://freesound.org/s/277302/, https://freesound.org/s/367422/, https://freesound.org/s/395807/ (FSD50K)
+- magic_fxmakeupforfilms (CC-BY-3.0): 1 recording(s); https://freesound.org/s/534385/
+- magnus589 (CC-BY-4.0): 2 recording(s); https://freesound.org/people/magnus589/sound/269466/, https://freesound.org/s/184578/
+- maisonsonique (CC-BY-3.0): 3 recording(s); https://freesound.org/s/196375/ (freesound-laion-640k), https://freesound.org/s/196377/ (FSD50K), https://freesound.org/s/196378/ (FSD50K)
+- MAJ061785 (CC-BY-3.0): 4 recording(s); https://freesound.org/s/85521/, https://freesound.org/s/85536/, https://freesound.org/s/85548/, https://freesound.org/s/85555/
+- mallement (CC-BY-3.0): 2 recording(s); https://freesound.org/s/160605/
+- manuelaurreaf (CC-BY-4.0): 1 recording(s); https://freesound.org/s/490098/
+- marb7e (CC-BY-4.0): 4 recording(s); https://freesound.org/s/620324/, https://freesound.org/s/620341/, https://freesound.org/s/620342/, https://freesound.org/s/620344/
+- marcel_farres (CC-BY-3.0): 2 recording(s); https://freesound.org/s/186121/, https://freesound.org/s/186126/
+- marco_luzi (CC-BY-3.0): 1 recording(s); https://freesound.org/s/403311/
+- MariaMNobre (CC-BY-3.0): 1 recording(s); https://freesound.org/s/424727/
+- markdmurray (CC-BY-3.0): 1 recording(s); https://freesound.org/people/markdmurray/sound/538910/
+- markpSFX (CC-BY-3.0): 6 recording(s); https://freesound.org/s/262153/, https://freesound.org/s/262189/, https://freesound.org/s/262194/
+- Marlene_Coetzer (CC-BY-3.0): 1 recording(s); https://freesound.org/s/594548/
+- marsal.oido (CC-BY-4.0): 1 recording(s); https://freesound.org/s/415829/
+- Marth8880 (CC-BY-4.0): 1 recording(s); https://freesound.org/s/199949/
+- mattew (CC-BY-3.0): 1 recording(s); https://freesound.org/s/40847/ (FSD50K)
+- MattRuthSound (CC-BY-4.0): 13 recording(s); https://freesound.org/s/550349/, https://freesound.org/s/550353/, https://freesound.org/s/550354/, https://freesound.org/s/561647/, https://freesound.org/s/561648/ ...
+- Maurice_J_K (CC-BY-3.0): 1 recording(s); https://freesound.org/s/343718/
+- MaxBjorverud (CC-BY-3.0): 2 recording(s); https://freesound.org/s/349102/, https://freesound.org/s/349103/
+- MaxDemianAGL (CC-BY-3.0): 1 recording(s); https://freesound.org/s/120174/
+- maxstcroix (CC-BY-3.0): 1 recording(s); https://freesound.org/s/507750/
+- mboscolo (CC-BY-3.0): 2 recording(s); https://freesound.org/s/212662/, https://freesound.org/s/212663/ (freesound-laion-640k)
+- Mega-X-stream (CC-BY-3.0): 1 recording(s); https://freesound.org/s/427413/
+- mensageirocs (CC-BY-3.0): 1 recording(s); https://freesound.org/s/232738/
+- MercyMain (CC-BY-4.0): 1 recording(s); https://freesound.org/s/504628/
+- Metzik (CC-BY-3.0): 1 recording(s); https://freesound.org/s/243971/
+- MHCerberus (CC-BY-3.0): 4 recording(s); https://freesound.org/s/141577/
+- mhusinsky (CC-BY-3.0): 1 recording(s); https://freesound.org/s/75969/
+- miastodzwiekow (CC-BY-4.0): 3 recording(s); https://freesound.org/people/miastodzwiekow/sound/105089/, https://freesound.org/s/102418/, https://freesound.org/s/96593/
+- miastodzwiekow (CC-BY-3.0): 1 recording(s); https://freesound.org/s/99166/ (FSD50K)
+- mich3d (CC-BY-3.0): 1 recording(s); https://freesound.org/s/12661/
+- michaelkoehler (CC-BY-4.0): 2 recording(s); https://freesound.org/s/191517/, https://freesound.org/s/214895/
+- Mick Gibbs (CC-BY-4.0): 1 recording(s); https://freesound.org/s/211479/
+- Mighael (CC-BY-3.0): 1 recording(s); https://freesound.org/s/593744/
+- miguelpascucci (CC-BY-4.0): 2 recording(s); https://freesound.org/s/349678/
+- Mika006 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/209282/
+- mikaelfernstrom (CC-BY-3.0): 12 recording(s); https://freesound.org/s/68655/, https://freesound.org/s/68676/, https://freesound.org/s/68679/, https://freesound.org/s/68687/, https://freesound.org/s/68690/ ...
+- mike_stranks (CC-BY-4.0): 1 recording(s); https://freesound.org/s/344497/
+- Miki_Loz (CC-BY-3.0): 1 recording(s); https://freesound.org/s/87085/
+- minimumlabyrinth (CC-BY-4.0): 2 recording(s); https://freesound.org/people/minimumlabyrinth/sound/620689/, https://freesound.org/s/620698/
+- Mivori (CC-BY-3.0): 1 recording(s); https://freesound.org/s/335281/
+- mkoenig (CC-BY-3.0): 1 recording(s); https://freesound.org/people/mkoenig/sound/81178/
+- mojomills (CC-BY-3.0): 2 recording(s); https://freesound.org/s/173637/, https://freesound.org/s/173738/
+- monkeyman535 (CC-BY-4.0): 1 recording(s); https://freesound.org/people/monkeyman535/sound/400130/
+- monkeyman535 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/324328/
+- montblanccandies (CC-BY-3.0): 1 recording(s); https://freesound.org/s/269478/ (FSD50K)
+- mookie182 (CC-BY-3.0): 3 recording(s); https://freesound.org/s/52224/ (FSD50K), https://freesound.org/s/52239/
+- moonfisher (CC-BY-3.0): 1 recording(s); https://freesound.org/s/191121/
+- morgantj (CC-BY-3.0): 2 recording(s); https://freesound.org/s/58850/, https://freesound.org/s/59578/ (FSD50K)
+- Motion_S (CC-BY-3.0): 6 recording(s); https://freesound.org/s/178417/, https://freesound.org/s/178895/, https://freesound.org/s/188004/ (FSD50K), https://freesound.org/s/221765/
+- Moulaythami (CC-BY-4.0): 2 recording(s); https://freesound.org/s/541303/, https://freesound.org/s/613141/
+- MoveAwayPodcast (CC-BY-4.0): 6 recording(s); https://freesound.org/s/555728/, https://freesound.org/s/555733/
+- MrAuralization (CC-BY-3.0): 5 recording(s); https://freesound.org/s/184571/, https://freesound.org/s/269516/, https://freesound.org/s/274846/, https://freesound.org/s/329093/
+- mrawsome14 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/175345/
+- mredig (CC-BY-3.0): 4 recording(s); https://freesound.org/s/120569/
+- MrProfDrDickweed (CC-BY-4.0): 1 recording(s); https://freesound.org/s/271204/
+- mrsorbias (CC-BY-4.0): 2 recording(s); https://freesound.org/people/mrsorbias/sound/344691/, https://freesound.org/people/mrsorbias/sound/426042/
+- msantoro11 (CC-BY-3.0): 4 recording(s); https://freesound.org/s/351117/, https://freesound.org/s/351120/, https://freesound.org/s/351122/
+- mshahen (CC-BY-4.0): 3 recording(s); https://freesound.org/s/185467/, https://freesound.org/s/271108/, https://freesound.org/s/517398/
+- mshahen (CC-BY-3.0): 1 recording(s); https://freesound.org/s/185446/
+- mugwood (CC-BY-4.0): 1 recording(s); https://freesound.org/s/236993/ (freesound-laion-640k)
+- musicbrain (CC-BY-4.0): 2 recording(s); https://freesound.org/people/musicbrain/sound/215688/, https://freesound.org/s/394879/
+- MWLANDI (CC-BY-3.0): 5 recording(s); https://freesound.org/s/85821/, https://freesound.org/s/85822/, https://freesound.org/s/85874/, https://freesound.org/s/85882/, https://freesound.org/s/85883/
+- mypantsfelldown (CC-BY-4.0): 2 recording(s); https://freesound.org/s/519447/
+- myrararara (CC-BY-3.0): 1 recording(s); https://freesound.org/s/412792/
+- n_audioman (CC-BY-3.0): 8 recording(s); https://freesound.org/s/318633/, https://freesound.org/s/318647/, https://freesound.org/s/321848/, https://freesound.org/s/321947/, https://freesound.org/s/321950/ ...
+- n_audioman (CC-BY-4.0): 4 recording(s); https://freesound.org/s/318626/, https://freesound.org/s/321842/, https://freesound.org/s/321846/, https://freesound.org/s/325371/
+- Nagwense (CC-BY-3.0): 1 recording(s); https://freesound.org/s/535372/
+- Nanakisan (CC-BY-3.0): 2 recording(s); https://freesound.org/s/132806/ (FSD50K), https://freesound.org/s/366170/ (FSD50K)
+- Natty23 (CC-BY-4.0): 1 recording(s); https://freesound.org/s/349194/
+- Natty23 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/349242/
+- Ndheger (CC-BY-3.0): 4 recording(s); https://freesound.org/s/118106/, https://freesound.org/s/118110/, https://freesound.org/s/118115/
+- nebulousflynn (CC-BY-3.0): 1 recording(s); https://freesound.org/s/269059/
+- neix (CC-BY-3.0): 1 recording(s); https://freesound.org/s/173329/
+- newagesoup (CC-BY-3.0): 2 recording(s); https://freesound.org/s/350360/, https://freesound.org/s/377834/
+- newlocknew (CC-BY-4.0): 2 recording(s); https://freesound.org/s/581545/, https://freesound.org/s/608241/
+- nfrae (CC-BY-3.0): 1 recording(s); https://freesound.org/s/167244/
+- nhaudio (CC-BY-4.0): 1 recording(s); https://freesound.org/s/185067/
+- nichislir (CC-BY-3.0): 1 recording(s); https://freesound.org/s/234558/
+- nicholaswyoung2 (CC-BY-3.0): 1 recording(s); https://freesound.org/people/nicholaswyoung2/sound/245426/
+- Nicistarful (CC-BY-3.0): 1 recording(s); https://freesound.org/s/344224/
+- nickrave (CC-BY-3.0): 2 recording(s); https://freesound.org/s/265109/
+- nicStage (CC-BY-4.0): 5 recording(s); https://freesound.org/s/462273/, https://freesound.org/s/462275/, https://freesound.org/s/462276/
+- nicStage (CC-BY-3.0): 1 recording(s); https://freesound.org/s/1949/
+- Nightflame (CC-BY-3.0): 1 recording(s); https://freesound.org/s/397601/
+- nissse (CC-BY-3.0): 1 recording(s); https://freesound.org/people/nissse/sound/39886/
+- niyaveronica (CC-BY-3.0): 1 recording(s); https://freesound.org/s/572161/
+- nofeedbak (CC-BY-4.0): 1 recording(s); https://freesound.org/s/95129/
+- NoiseCollector (CC-BY-3.0): 37 recording(s); https://freesound.org/people/NoiseCollector/sound/106075/, https://freesound.org/s/100111/, https://freesound.org/s/107452/, https://freesound.org/s/107457/, https://freesound.org/s/125612/ ...
+- NoiseIntent (CC-BY-3.0): 2 recording(s); https://freesound.org/people/NoiseIntent/sound/413965/, https://freesound.org/people/NoiseIntent/sound/413970/
+- northern87 (CC-BY-4.0): 1 recording(s); https://freesound.org/people/northern87/sound/132894/
+- Nosebleed Cinema (CC-BY-3.0): 1 recording(s); https://freesound.org/s/91275/
+- nothayama (CC-BY-3.0): 2 recording(s); https://freesound.org/s/172497/, https://freesound.org/s/172504/
+- Npeo (CC-BY-3.0): 1 recording(s); https://freesound.org/s/221672/
+- ObieDaz (CC-BY-3.0): 1 recording(s); https://freesound.org/s/393785/
+- OBXJohn (CC-BY-4.0): 1 recording(s); https://freesound.org/s/242933/
+- odditonic (CC-BY-3.0): 2 recording(s); https://freesound.org/s/241209/, https://freesound.org/s/241210/
+- oddmonolithsound (CC-BY-3.0): 1 recording(s); https://freesound.org/s/334161/
+- odilonmarcenaro (CC-BY-3.0): 1 recording(s); https://freesound.org/s/235942/
+- Oh_my_dear_deer (CC-BY-4.0): 1 recording(s); https://freesound.org/s/524348/
+- oldestmillennial (CC-BY-3.0): 1 recording(s); https://freesound.org/s/538216/
+- Omachronic (CC-BY-3.0): 1 recording(s); https://freesound.org/s/130342/ (freesound-laion-640k)
+- Omar Alvarado (CC-BY-3.0): 1 recording(s); https://freesound.org/s/254553/
+- omnisounddesign (CC-BY-3.0): 7 recording(s); https://freesound.org/s/334696/, https://freesound.org/s/336843/, https://freesound.org/s/336845/, https://freesound.org/s/336848/, https://freesound.org/s/338080/
+- OmolemoMakete (CC-BY-3.0): 4 recording(s); https://freesound.org/s/492182/, https://freesound.org/s/492191/, https://freesound.org/s/492595/
+- ondrosik (CC-BY-4.0): 2 recording(s); https://freesound.org/s/121284/, https://freesound.org/s/122648/
+- ondrosik (CC-BY-3.0): 1 recording(s); https://freesound.org/s/183159/
+- orginaljun (CC-BY-3.0): 1 recording(s); https://freesound.org/s/151674/
+- origin35 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/125721/
+- OroborosNZ (CC-BY-4.0): 2 recording(s); https://freesound.org/s/179565/
+- OSH37 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/140829/
+- Otakua (CC-BY-3.0): 4 recording(s); https://freesound.org/s/217948/ (FSD50K), https://freesound.org/s/217954/ (FSD50K), https://freesound.org/s/217991/, https://freesound.org/s/219897/ (FSD50K)
+- OTBTechno (CC-BY-3.0): 1 recording(s); https://freesound.org/s/152595/ (FSD50K)
+- ottophokus (CC-BY-3.0): 1 recording(s); https://freesound.org/s/78404/ (freesound-laion-640k)
+- Owl (CC-BY-4.0): 3 recording(s); https://freesound.org/s/391201/, https://freesound.org/s/391216/
+- Owl (CC-BY-3.0): 6 recording(s); https://freesound.org/s/191737/, https://freesound.org/s/195299/, https://freesound.org/s/195301/, https://freesound.org/s/195302/, https://freesound.org/s/387905/ ...
+- OwlStorm (CC-BY-3.0): 5 recording(s); https://freesound.org/s/151214/ (FSD50K), https://freesound.org/s/151226/, https://freesound.org/s/151239/, https://freesound.org/s/212180/
+- Parasonya (CC-BY-3.0): 1 recording(s); https://freesound.org/s/434268/
+- passAirmangrace (CC-BY-3.0): 3 recording(s); https://freesound.org/s/340872/, https://freesound.org/s/340873/, https://freesound.org/s/340892/
+- patchen (CC-BY-3.0): 10 recording(s); https://freesound.org/s/20189/, https://freesound.org/s/8911/, https://freesound.org/s/8914/, https://freesound.org/s/8921/, https://freesound.org/s/8961/ ...
+- patrick1337 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/216614/
+- pauliperez1999 (CC-BY-3.0): 2 recording(s); https://freesound.org/s/428773/, https://freesound.org/s/428775/ (FSD50K)
+- paulmessier (CC-BY-4.0): 1 recording(s); https://freesound.org/people/paulmessier/sound/264870/
+- PaulPauwels (CC-BY-3.0): 1 recording(s); https://freesound.org/s/489017/
+- Peacewaves (CC-BY-3.0): 1 recording(s); https://freesound.org/s/317663/
+- Pedaling Prince (CC-BY-3.0): 1 recording(s); https://freesound.org/people/Pedaling Prince/sound/275695/
+- pepotx (CC-BY-3.0): 1 recording(s); https://freesound.org/s/336323/
+- Percy Duke (CC-BY-3.0): 3 recording(s); https://freesound.org/s/23441/ (FSD50K), https://freesound.org/s/23522/, https://freesound.org/s/420634/
+- PerMagnusLindborg (CC-BY-4.0): 1 recording(s); https://freesound.org/s/324242/
+- personum (CC-BY-3.0): 1 recording(s); https://freesound.org/s/104189/
+- PeteBarry (CC-BY-4.0): 2 recording(s); https://freesound.org/s/464854/
+- Peteguy (CC-BY-3.0): 1 recording(s); https://freesound.org/s/161475/
+- pfranzen (CC-BY-4.0): 3 recording(s); https://freesound.org/s/423215/, https://freesound.org/s/486465/
+- pfranzen (CC-BY-3.0): 5 recording(s); https://freesound.org/s/264602/, https://freesound.org/s/332178/, https://freesound.org/s/340926/, https://freesound.org/s/363705/, https://freesound.org/s/391310/
+- pgonsilva (CC-BY-3.0): 1 recording(s); https://freesound.org/s/183652/
+- phenoxy (CC-BY-3.0): 2 recording(s); https://freesound.org/s/195457/
+- Phi_Sound (CC-BY-4.0): 1 recording(s); https://freesound.org/s/234770/
+- PhilStrahl (CC-BY-4.0): 1 recording(s); https://freesound.org/s/497020/ (freesound-laion-640k)
+- Phistomefel (CC-BY-3.0): 1 recording(s); https://freesound.org/s/326548/
+- phonoflora (CC-BY-4.0): 4 recording(s); https://freesound.org/s/201182/, https://freesound.org/s/201183/
+- pipelyd (CC-BY-3.0): 2 recording(s); https://freesound.org/s/162496/, https://freesound.org/s/162497/
+- pjcohen (CC-BY-3.0): 6 recording(s); https://freesound.org/s/414645/, https://freesound.org/s/414646/, https://freesound.org/s/414648/, https://freesound.org/s/414649/, https://freesound.org/s/414652/ ...
+- plingativator (CC-BY-3.0): 6 recording(s); https://freesound.org/s/101156/ (FSD50K), https://freesound.org/s/188870/, https://freesound.org/s/188885/, https://freesound.org/s/188902/, https://freesound.org/s/188903/ ...
+- plittledale (CC-BY-3.0): 1 recording(s); https://freesound.org/s/203449/
+- pogmothoin (CC-BY-4.0): 2 recording(s); https://freesound.org/s/401302/
+- pogmothoin (CC-BY-3.0): 1 recording(s); https://freesound.org/s/401676/
+- poissonmort (CC-BY-3.0): 1 recording(s); https://freesound.org/s/157206/
+- Pooleside (CC-BY-3.0): 1 recording(s); https://freesound.org/s/429388/
+- Porphyr (CC-BY-3.0): 1 recording(s); https://freesound.org/s/187975/
+- primisteka (CC-BY-3.0): 1 recording(s); https://freesound.org/s/251592/
+- ProjectAkain (CC-BY-3.0): 1 recording(s); https://freesound.org/s/262355/
+- proyectosonidosias (CC-BY-3.0): 4 recording(s); https://freesound.org/s/484578/, https://freesound.org/s/484581/, https://freesound.org/s/486827/, https://freesound.org/s/487785/
+- pthj412 (CC-BY-3.0): 2 recording(s); https://freesound.org/s/224005/, https://freesound.org/s/224006/
+- pugaeme (CC-BY-3.0): 6 recording(s); https://freesound.org/s/396875/, https://freesound.org/s/396879/, https://freesound.org/s/396892/
+- Puniho (CC-BY-3.0): 5 recording(s); https://freesound.org/s/184197/, https://freesound.org/s/324345/, https://freesound.org/s/324347/, https://freesound.org/s/324350/
+- qfox123 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/462226/
+- qubodup (CC-BY-3.0): 13 recording(s); https://freesound.org/s/147244/, https://freesound.org/s/191575/, https://freesound.org/s/191994/, https://freesound.org/s/194877/, https://freesound.org/s/194878/ ...
+- quetzalcontla (CC-BY-3.0): 1 recording(s); https://freesound.org/s/387228/
+- Quistard (CC-BY-3.0): 1 recording(s); https://freesound.org/s/237753/
+- Raccoonanimator (CC-BY-3.0): 1 recording(s); https://freesound.org/s/160909/
+- rachelcatallo (CC-BY-3.0): 1 recording(s); https://freesound.org/s/187922/
+- rainial.co (CC-BY-4.0): 3 recording(s); https://freesound.org/s/571683/, https://freesound.org/s/571712/, https://freesound.org/s/571780/
+- Ramston (CC-BY-3.0): 1 recording(s); https://freesound.org/s/320544/
+- rayjensen (CC-BY-4.0): 3 recording(s); https://freesound.org/people/rayjensen/sound/347226/, https://freesound.org/s/347222/, https://freesound.org/s/347223/
+- rayprice (CC-BY-3.0): 1 recording(s); https://freesound.org/s/155006/ (freesound-laion-640k)
+- Razzvio (CC-BY-3.0): 2 recording(s); https://freesound.org/s/79148/, https://freesound.org/s/79576/
+- rdaly95 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/387162/
+- Reenen007 (CC-BY-4.0): 1 recording(s); https://freesound.org/s/538675/
+- reinsamba (CC-BY-3.0): 6 recording(s); https://freesound.org/s/24794/, https://freesound.org/s/46537/, https://freesound.org/s/46964/ (FSD50K), https://freesound.org/s/57794/, https://freesound.org/s/57796/ ...
+- reinsamba (CC-BY-4.0): 2 recording(s); https://freesound.org/s/14909/, https://freesound.org/s/55066/
+- renatofarabeuf (CC-BY-3.0): 1 recording(s); https://freesound.org/s/242119/
+- Resinderate (CC-BY-3.0): 1 recording(s); https://freesound.org/s/340378/
+- retropttam (CC-BY-3.0): 2 recording(s); https://freesound.org/s/176154/
+- reyborlaza (CC-BY-4.0): 1 recording(s); https://freesound.org/people/reyborlaza/sound/588187/
+- rfmfilm (CC-BY-3.0): 1 recording(s); https://freesound.org/s/275132/ (FSD50K)
+- RHumphries (CC-BY-3.0): 5 recording(s); https://freesound.org/s/1009/, https://freesound.org/s/1011/, https://freesound.org/s/1037/, https://freesound.org/s/993/, https://freesound.org/s/994/
+- Riaan3ignite (CC-BY-3.0): 2 recording(s); https://freesound.org/s/543093/, https://freesound.org/s/543094/
+- RICHERlandTV (CC-BY-3.0): 3 recording(s); https://freesound.org/s/216087/, https://freesound.org/s/232358/
+- Rico_Casazza (CC-BY-4.0): 2 recording(s); https://freesound.org/s/567905/, https://freesound.org/s/591608/
+- riddzy (CC-BY-3.0): 7 recording(s); https://freesound.org/s/234573/, https://freesound.org/s/234584/, https://freesound.org/s/234587/, https://freesound.org/s/234596/, https://freesound.org/s/234597/ ...
+- Rildo3000 (CC-BY-3.0): 1 recording(s); https://freesound.org/people/Rildo3000/sound/342652/
+- rivernile7 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/240963/
+- rjbrown85 (CC-BY-3.0): 3 recording(s); https://freesound.org/s/151697/, https://freesound.org/s/156847/
+- rkeato (CC-BY-3.0): 2 recording(s); https://freesound.org/s/118048/
+- RoganMcDougald (CC-BY-3.0): 1 recording(s); https://freesound.org/s/260436/
+- RoninMastaFX (CC-BY-3.0): 1 recording(s); https://freesound.org/s/75333/
+- ross_stack (CC-BY-3.0): 1 recording(s); https://freesound.org/s/220776/
+- roubignolle (CC-BY-4.0): 1 recording(s); https://freesound.org/s/34686/
+- roubignolle (CC-BY-3.0): 2 recording(s); https://freesound.org/s/36338/, https://freesound.org/s/36553/
+- Roulaine (CC-BY-3.0): 1 recording(s); https://freesound.org/s/267974/
+- Rshai (CC-BY-3.0): 1 recording(s); https://freesound.org/s/167262/
+- RSilveira_88 (CC-BY-4.0): 8 recording(s); https://freesound.org/s/216220/, https://freesound.org/s/216331/, https://freesound.org/s/216335/, https://freesound.org/s/216340/, https://freesound.org/s/216341/ ...
+- RSilveira_88 (CC-BY-3.0): 3 recording(s); https://freesound.org/s/216217/, https://freesound.org/s/216223/ (FSD50K), https://freesound.org/s/216236/ (FSD50K)
+- RTB45 (CC-BY-4.0): 1 recording(s); https://freesound.org/people/RTB45/sound/257730/
+- Ruben_Uitenweerde (CC-BY-3.0): 2 recording(s); https://freesound.org/people/Ruben_Uitenweerde/sound/486167/, https://freesound.org/s/486164/ (freesound-laion-640k)
+- RuonVNiekerk (CC-BY-3.0): 5 recording(s); https://freesound.org/s/327909/, https://freesound.org/s/327917/, https://freesound.org/s/327918/, https://freesound.org/s/327919/, https://freesound.org/s/327922/
+- ryanconway (CC-BY-3.0): 1 recording(s); https://freesound.org/s/260743/
+- ryusa (CC-BY-3.0): 5 recording(s); https://freesound.org/s/467586/, https://freesound.org/s/467587/, https://freesound.org/s/467593/, https://freesound.org/s/531162/
+- S. Dedalus (CC-BY-3.0): 6 recording(s); https://freesound.org/s/194650/, https://freesound.org/s/194654/, https://freesound.org/s/194665/, https://freesound.org/s/194667/, https://freesound.org/s/211162/ ...
+- SaddleBag043 (CC-BY-4.0): 1 recording(s); https://freesound.org/s/458579/
+- saggaextreme (CC-BY-3.0): 1 recording(s); https://freesound.org/s/478726/
+- sagosen (CC-BY-3.0): 1 recording(s); https://freesound.org/s/21103/
+- SamKolber (CC-BY-3.0): 6 recording(s); https://freesound.org/s/201148/, https://freesound.org/s/203023/, https://freesound.org/s/210023/, https://freesound.org/s/210025/, https://freesound.org/s/210027/
+- SamontBlack (CC-BY-3.0): 1 recording(s); https://freesound.org/s/608875/ (freesound-laion-640k)
+- samule44 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/96025/
+- sandyrb (CC-BY-4.0): 1 recording(s); https://freesound.org/s/84347/
+- sandyrb (CC-BY-3.0): 10 recording(s); https://freesound.org/s/86352/, https://freesound.org/s/86656/, https://freesound.org/s/86657/, https://freesound.org/s/86659/, https://freesound.org/s/93144/ ...
+- saphe (CC-BY-4.0): 1 recording(s); https://freesound.org/s/150951/
+- sarana (CC-BY-3.0): 1 recording(s); https://freesound.org/s/83183/
+- sarge4267 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/102720/
+- Sasan12 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/533178/
+- Sauron974 (CC-BY-4.0): 1 recording(s); https://freesound.org/s/188733/
+- SavvahSjuhengof (CC-BY-3.0): 1 recording(s); https://freesound.org/s/324269/
+- sazman (CC-BY-4.0): 1 recording(s); https://freesound.org/people/sazman/sound/7876/
+- sbordage (CC-BY-3.0): 3 recording(s); https://freesound.org/s/126741/, https://freesound.org/s/126746/
+- schluppipuppie (CC-BY-3.0): 1 recording(s); https://freesound.org/s/12892/
+- scriotxstudios (CC-BY-3.0): 1 recording(s); https://freesound.org/s/348753/
+- scriptique (CC-BY-4.0): 2 recording(s); https://freesound.org/s/50823/
+- SDLx (CC-BY-3.0): 2 recording(s); https://freesound.org/s/194651/, https://freesound.org/s/194656/
+- seanf (CC-BY-3.0): 1 recording(s); https://freesound.org/s/70893/
+- secondbody (CC-BY-3.0): 1 recording(s); https://freesound.org/s/50357/
+- seenms (CC-BY-3.0): 7 recording(s); https://freesound.org/s/421617/, https://freesound.org/s/427812/, https://freesound.org/s/427813/, https://freesound.org/s/427814/, https://freesound.org/s/518675/
+- senitiel (CC-BY-3.0): 1 recording(s); https://freesound.org/s/220613/
+- Sergenious (CC-BY-4.0): 1 recording(s); https://freesound.org/s/55832/
+- SergioJbs (CC-BY-4.0): 1 recording(s); https://freesound.org/people/SergioJbs/sound/580572/
+- Setuniman (CC-BY-4.0): 1 recording(s); https://freesound.org/s/134783/
+- shelf-employed (CC-BY-3.0): 1 recording(s); https://freesound.org/s/397027/
+- shelf-employed (CC-BY-4.0): 1 recording(s); https://freesound.org/people/shelf-employed/sound/610758/
+- shimsewn (CC-BY-4.0): 1 recording(s); https://freesound.org/s/62009/
+- ShotgunPicker (CC-BY-3.0): 1 recording(s); https://freesound.org/s/137044/ (freesound-laion-640k)
+- SilverIllusionist (CC-BY-4.0): 2 recording(s); https://freesound.org/s/411174/, https://freesound.org/s/472687/
+- silversatyr (CC-BY-3.0): 1 recording(s); https://freesound.org/s/333267/ (FSD50K)
+- simple machines (CC-BY-4.0): 1 recording(s); https://freesound.org/people/simple machines/sound/44978/
+- simpsi (CC-BY-3.0): 1 recording(s); https://freesound.org/s/175667/
+- sinatra314 (CC-BY-3.0): 2 recording(s); https://freesound.org/s/58449/, https://freesound.org/s/58454/
+- Sirderf (CC-BY-3.0): 3 recording(s); https://freesound.org/s/332295/, https://freesound.org/s/333679/
+- sjnewton (CC-BY-3.0): 1 recording(s); https://freesound.org/s/256575/
+- SkippyBog (CC-BY-4.0): 1 recording(s); https://freesound.org/s/104536/
+- SkullkSound (CC-BY-4.0): 1 recording(s); https://freesound.org/s/445915/
+- SkyernAklea (CC-BY-3.0): 1 recording(s); https://freesound.org/s/430077/
+- Slanesh (CC-BY-3.0): 1 recording(s); https://freesound.org/s/31777/
+- Slave2theLight (CC-BY-4.0): 7 recording(s); https://freesound.org/s/157019/, https://freesound.org/s/157020/, https://freesound.org/s/157021/, https://freesound.org/s/157122/
+- Slave2theLight (CC-BY-3.0): 1 recording(s); https://freesound.org/s/157038/
+- SmartWentCody (CC-BY-4.0): 1 recording(s); https://freesound.org/s/179007/
+- smokenweewALT (CC-BY-3.0): 4 recording(s); https://freesound.org/s/412384/, https://freesound.org/s/412385/, https://freesound.org/s/412387/, https://freesound.org/s/412388/
+- smokingsound (CC-BY-3.0): 2 recording(s); https://freesound.org/s/331703/
+- Smullen93 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/340349/
+- Snapper4298 (CC-BY-3.0): 2 recording(s); https://freesound.org/s/177361/, https://freesound.org/s/179189/
+- snapssound (CC-BY-4.0): 2 recording(s); https://freesound.org/s/573228/, https://freesound.org/s/587890/
+- Snoman (CC-BY-3.0): 1 recording(s); https://freesound.org/s/9913/
+- snotch (CC-BY-3.0): 1 recording(s); https://freesound.org/s/125742/
+- SocializedArtist45 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/266595/
+- sofi.om (CC-BY-3.0): 2 recording(s); https://freesound.org/s/428367/, https://freesound.org/s/428430/
+- soggyprod (CC-BY-3.0): 1 recording(s); https://freesound.org/people/soggyprod/sound/580878/
+- sonictechtonic (CC-BY-3.0): 3 recording(s); https://freesound.org/s/241278/, https://freesound.org/s/242217/, https://freesound.org/s/243566/
+- sonsdebarcelona (CC-BY-3.0): 3 recording(s); https://freesound.org/s/187813/, https://freesound.org/s/187818/, https://freesound.org/s/187824/
+- SophieMezaM (CC-BY-3.0): 1 recording(s); https://freesound.org/s/446070/
+- SophronsineSoundDesign (CC-BY-3.0): 1 recording(s); https://freesound.org/s/274308/
+- sound_ims (CC-BY-3.0): 2 recording(s); https://freesound.org/s/131526/, https://freesound.org/s/131530/
+- soundbytez (CC-BY-3.0): 7 recording(s); https://freesound.org/people/soundbytez/sound/99253/, https://freesound.org/people/soundbytez/sound/99255/, https://freesound.org/s/116226/, https://freesound.org/s/116229/, https://freesound.org/s/99230/ ...
+- SoundEnsemble (CC-BY-4.0): 2 recording(s); https://freesound.org/s/250287/
+- SoundLover16 (CC-BY-4.0): 1 recording(s); https://freesound.org/s/322598/
+- SoundMarnus (CC-BY-3.0): 3 recording(s); https://freesound.org/s/491767/, https://freesound.org/s/491774/
+- soundmary (CC-BY-4.0): 3 recording(s); https://freesound.org/s/194995/, https://freesound.org/s/194999/
+- soundmary (CC-BY-3.0): 1 recording(s); https://freesound.org/s/194993/
+- SoundMunger (CC-BY-3.0): 1 recording(s); https://freesound.org/s/62263/ (FSD50K)
+- soundskeep (CC-BY-3.0): 1 recording(s); https://freesound.org/people/soundskeep/sound/353248/
+- SoundsofTh (CC-BY-3.0): 1 recording(s); https://freesound.org/s/434940/
+- Sparrer (CC-BY-3.0): 4 recording(s); https://freesound.org/s/58967/, https://freesound.org/s/62542/, https://freesound.org/s/62543/, https://freesound.org/s/62546/
+- speedygonzo (CC-BY-3.0): 3 recording(s); https://freesound.org/s/257638/, https://freesound.org/s/257663/, https://freesound.org/s/257667/
+- spiehler (CC-BY-4.0): 1 recording(s); https://freesound.org/s/266671/
+- Splushionsindasky (CC-BY-4.0): 1 recording(s); https://freesound.org/s/428828/
+- spoonbender (CC-BY-4.0): 1 recording(s); https://freesound.org/s/244941/
+- SRuelas (CC-BY-3.0): 2 recording(s); https://freesound.org/s/334509/
+- Staile (CC-BY-3.0): 1 recording(s); https://freesound.org/s/26340/
+- steako (CC-BY-3.0): 1 recording(s); https://freesound.org/s/414823/
+- stereostereo (CC-BY-3.0): 3 recording(s); https://freesound.org/s/117339/, https://freesound.org/s/117347/, https://freesound.org/s/124533/
+- stevelalonde (CC-BY-3.0): 4 recording(s); https://freesound.org/s/80478/ (FSD50K), https://freesound.org/s/80479/ (FSD50K), https://freesound.org/s/80480/ (FSD50K)
+- SteveMeli (CC-BY-3.0): 1 recording(s); https://freesound.org/s/265145/
+- steveygos93 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/80401/
+- Stevious42 (CC-BY-3.0): 3 recording(s); https://freesound.org/s/259606/ (FSD50K), https://freesound.org/s/259619/
+- stiffman (CC-BY-3.0): 1 recording(s); https://freesound.org/s/381965/
+- StoneyWaters (CC-BY-4.0): 2 recording(s); https://freesound.org/s/445471/
+- Stumber (CC-BY-3.0): 2 recording(s); https://freesound.org/s/212690/, https://freesound.org/s/212691/
+- stwrongtone (CC-BY-3.0): 1 recording(s); https://freesound.org/s/175396/
+- suhral (CC-BY-3.0): 2 recording(s); https://freesound.org/s/346152/, https://freesound.org/s/346154/
+- SunnySideSound (CC-BY-3.0): 3 recording(s); https://freesound.org/s/66813/, https://freesound.org/s/67800/
+- suonho (CC-BY-3.0): 2 recording(s); https://freesound.org/s/17782/, https://freesound.org/s/3202/
+- supersound23 (CC-BY-4.0): 1 recording(s); https://freesound.org/s/350498/
+- Suso_Ramallo (CC-BY-4.0): 1 recording(s); https://freesound.org/s/119642/
+- Suz_Soundcreations (CC-BY-3.0): 3 recording(s); https://freesound.org/s/180530/, https://freesound.org/s/180532/, https://freesound.org/s/192097/
+- suzzy457 (CC-BY-3.0): 2 recording(s); https://freesound.org/s/268143/
+- swelltoe77 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/427020/
+- Swi3rszczu (CC-BY-3.0): 1 recording(s); https://freesound.org/s/437309/
+- swuing (CC-BY-3.0): 3 recording(s); https://freesound.org/s/37678/, https://freesound.org/s/38117/, https://freesound.org/s/38876/
+- synthetic-oz (CC-BY-3.0): 1 recording(s); https://freesound.org/s/162721/
+- szisziszilvi (CC-BY-3.0): 1 recording(s); https://freesound.org/s/488135/
+- tadaizm (CC-BY-4.0): 2 recording(s); https://freesound.org/s/490296/
+- tagirov (CC-BY-3.0): 2 recording(s); https://freesound.org/s/131379/, https://freesound.org/s/131380/
+- Taira Komori (CC-BY-3.0): 12 recording(s); https://freesound.org/s/211699/, https://freesound.org/s/211700/, https://freesound.org/s/211901/, https://freesound.org/s/211919/, https://freesound.org/s/211930/ ...
+- tatianafeudal (CC-BY-3.0): 3 recording(s); https://freesound.org/s/542248/, https://freesound.org/s/542249/
+- taurindb (CC-BY-3.0): 2 recording(s); https://freesound.org/s/136052/
+- tayingalive (CC-BY-4.0): 1 recording(s); https://freesound.org/s/442552/
+- Tdude9000 (CC-BY-3.0): 8 recording(s); https://freesound.org/s/138316/, https://freesound.org/s/138335/, https://freesound.org/s/138339/, https://freesound.org/s/138340/, https://freesound.org/s/138343/
+- Terhen (CC-BY-3.0): 4 recording(s); https://freesound.org/s/234170/, https://freesound.org/s/234180/, https://freesound.org/s/234195/, https://freesound.org/s/234205/
+- Teron (CC-BY-3.0): 1 recording(s); https://freesound.org/s/90738/
+- Tewkesound (CC-BY-3.0): 1 recording(s); https://freesound.org/s/140150/ (FSD50K)
+- thatjeffcarter (CC-BY-3.0): 5 recording(s); https://freesound.org/s/106108/, https://freesound.org/s/106111/, https://freesound.org/s/120744/, https://freesound.org/s/149398/, https://freesound.org/s/223277/
+- ThatoMadiskwane (CC-BY-4.0): 2 recording(s); https://freesound.org/s/490629/, https://freesound.org/s/490638/
+- THE_bizniss (CC-BY-3.0): 1 recording(s); https://freesound.org/s/39536/
+- The_Matt_Freeman (CC-BY-3.0): 1 recording(s); https://freesound.org/s/222755/
+- thecityrings (CC-BY-3.0): 6 recording(s); https://freesound.org/s/131458/, https://freesound.org/s/207309/, https://freesound.org/s/207310/, https://freesound.org/s/208182/, https://freesound.org/s/208464/ ...
+- themfish (CC-BY-4.0): 1 recording(s); https://freesound.org/s/45821/
+- themfish (CC-BY-3.0): 4 recording(s); https://freesound.org/s/33844/, https://freesound.org/s/367307/ (FSD50K), https://freesound.org/s/45824/
+- TheOmegaPixel (CC-BY-3.0): 1 recording(s); https://freesound.org/s/187866/
+- TheScarlettWitch89 (CC-BY-3.0): 5 recording(s); https://freesound.org/s/414942/, https://freesound.org/s/414980/, https://freesound.org/s/415287/, https://freesound.org/s/415291/, https://freesound.org/s/415543/
+- theshaggyfreak (CC-BY-3.0): 1 recording(s); https://freesound.org/s/317833/
+- TheSoundcatcher (CC-BY-3.0): 6 recording(s); https://freesound.org/s/144909/, https://freesound.org/s/144910/, https://freesound.org/s/144924/, https://freesound.org/s/315648/
+- TheWorldOfSound (CC-BY-4.0): 3 recording(s); https://freesound.org/people/TheWorldOfSound/sound/581781/, https://freesound.org/s/581437/
+- thfc140491 (CC-BY-3.0): 1 recording(s); https://freesound.org/people/thfc140491/sound/90013/
+- Thomas_Marcum (CC-BY-3.0): 1 recording(s); https://freesound.org/people/Thomas_Marcum/sound/447945/
+- thorvandahl (CC-BY-4.0): 1 recording(s); https://freesound.org/people/thorvandahl/sound/184212/
+- Thoryn (CC-BY-3.0): 2 recording(s); https://freesound.org/s/538075/, https://freesound.org/s/538077/
+- threeboot.tfg (CC-BY-3.0): 1 recording(s); https://freesound.org/s/460520/
+- tim.kahn (CC-BY-4.0): 10 recording(s); https://freesound.org/s/23733/, https://freesound.org/s/337000/, https://freesound.org/s/61250/, https://freesound.org/s/615863/, https://freesound.org/s/615874/ ...
+- timgormly (CC-BY-3.0): 1 recording(s); https://freesound.org/s/170963/
+- timmy_h123 (CC-BY-3.0): 18 recording(s); https://freesound.org/s/158148/, https://freesound.org/s/158156/, https://freesound.org/s/158161/, https://freesound.org/s/158162/, https://freesound.org/s/158169/ ...
+- TinyJiro (CC-BY-3.0): 1 recording(s); https://freesound.org/s/96891/
+- tlipfert (CC-BY-3.0): 2 recording(s); https://freesound.org/people/tlipfert/sound/192230/, https://freesound.org/people/tlipfert/sound/192231/
+- tomc1985 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/84663/
+- Tomlija (CC-BY-3.0): 11 recording(s); https://freesound.org/people/Tomlija/sound/106553/, https://freesound.org/people/Tomlija/sound/110107/, https://freesound.org/s/106556/, https://freesound.org/s/109487/, https://freesound.org/s/198787/ ...
+- tomschuetz (CC-BY-4.0): 1 recording(s); https://freesound.org/s/541512/
+- tosha73 (CC-BY-4.0): 6 recording(s); https://freesound.org/people/tosha73/sound/560504/, https://freesound.org/s/533259/, https://freesound.org/s/540778/, https://freesound.org/s/540782/, https://freesound.org/s/546860/
+- Trautwein (CC-BY-3.0): 1 recording(s); https://freesound.org/people/Trautwein/sound/262577/
+- Trentyham (CC-BY-3.0): 2 recording(s); https://freesound.org/s/208911/, https://freesound.org/s/208931/
+- Tritus (CC-BY-3.0): 2 recording(s); https://freesound.org/s/197280/ (FSD50K), https://freesound.org/s/197282/ (FSD50K)
+- trouby (CC-BY-3.0): 1 recording(s); https://freesound.org/people/trouby/sound/362978/
+- Troutpack (CC-BY-4.0): 1 recording(s); https://freesound.org/s/590117/
+- TwistedLemon (CC-BY-3.0): 1 recording(s); https://freesound.org/s/564/
+- Tyronm123 (CC-BY-4.0): 2 recording(s); https://freesound.org/s/541568/, https://freesound.org/s/541569/
+- uair01 (CC-BY-3.0): 4 recording(s); https://freesound.org/people/uair01/sound/57627/, https://freesound.org/s/57628/, https://freesound.org/s/57801/, https://freesound.org/s/89285/
+- ultradust (CC-BY-4.0): 3 recording(s); https://freesound.org/people/ultradust/sound/166936/, https://freesound.org/people/ultradust/sound/167739/, https://freesound.org/s/167514/
+- ultradust (CC-BY-3.0): 1 recording(s); https://freesound.org/s/166934/
+- unchaz (CC-BY-3.0): 3 recording(s); https://freesound.org/s/150953/ (FSD50K), https://freesound.org/s/150954/ (FSD50K), https://freesound.org/s/150969/ (FSD50K)
+- unfa (CC-BY-3.0): 4 recording(s); https://freesound.org/s/162764/ (FSD50K), https://freesound.org/s/180041/ (FSD50K), https://freesound.org/s/180048/ (FSD50K), https://freesound.org/s/209316/
+- Unisha_17 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/446673/
+- univ_lyon3 (CC-BY-3.0): 5 recording(s); https://freesound.org/s/365666/, https://freesound.org/s/367085/, https://freesound.org/s/410827/, https://freesound.org/s/410834/
+- urupin (CC-BY-4.0): 1 recording(s); https://freesound.org/s/360363/
+- Uzbazur345 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/329924/
+- videog (CC-BY-3.0): 1 recording(s); https://freesound.org/s/149190/
+- vikuserro (CC-BY-3.0): 1 recording(s); https://freesound.org/s/341038/ (FSD50K)
+- vince2323 (CC-BY-3.0): 4 recording(s); https://freesound.org/s/408057/, https://freesound.org/s/408070/, https://freesound.org/s/408294/
+- vinjatovix (CC-BY-3.0): 1 recording(s); https://freesound.org/s/240540/
+- Vinrax (CC-BY-4.0): 1 recording(s); https://freesound.org/s/166030/
+- visualasylum (CC-BY-4.0): 1 recording(s); https://freesound.org/s/329787/
+- VlatkoBlazek (CC-BY-3.0): 2 recording(s); https://freesound.org/s/261403/
+- VlatkoBlazek (CC-BY-4.0): 2 recording(s); https://freesound.org/s/192001/, https://freesound.org/s/260979/
+- volivieri (CC-BY-4.0): 3 recording(s); https://freesound.org/s/241993/, https://freesound.org/s/37193/, https://freesound.org/s/80139/
+- volivieri (CC-BY-3.0): 3 recording(s); https://freesound.org/s/37167/, https://freesound.org/s/37174/
+- volpone (CC-BY-3.0): 1 recording(s); https://freesound.org/s/495891/ (freesound-laion-640k)
+- Volterock (CC-BY-3.0): 1 recording(s); https://freesound.org/s/434402/
+- Vortichez (CC-BY-4.0): 1 recording(s); https://freesound.org/people/Vortichez/sound/333070/
+- vtkproductions.com (CC-BY-3.0): 1 recording(s); https://freesound.org/s/131571/
+- vtownpunks (CC-BY-3.0): 2 recording(s); https://freesound.org/s/131887/, https://freesound.org/s/131889/
+- vumseplutten1709 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/242914/
+- wearefreeSFX (CC-BY-3.0): 1 recording(s); https://freesound.org/s/586968/
+- Wihan98 (CC-BY-4.0): 1 recording(s); https://freesound.org/s/544148/
+- wildear1 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/94997/
+- wildweasel (CC-BY-4.0): 1 recording(s); https://freesound.org/s/42111/
+- willc2_45220 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/75137/
+- WIM (CC-BY-3.0): 1 recording(s); https://freesound.org/s/26401/
+- wingfisher (CC-BY-3.0): 1 recording(s); https://freesound.org/s/516918/ (freesound-laion-640k)
+- wjoojoo (CC-BY-4.0): 12 recording(s); https://freesound.org/s/254198/, https://freesound.org/s/254199/, https://freesound.org/s/275706/, https://freesound.org/s/275707/, https://freesound.org/s/275708/ ...
+- Wrylytucker (CC-BY-3.0): 1 recording(s); https://freesound.org/s/85124/
+- Wuaga (CC-BY-4.0): 2 recording(s); https://freesound.org/s/417856/
+- XRTdumper (CC-BY-3.0): 1 recording(s); https://freesound.org/s/362964/
+- xserra (CC-BY-4.0): 2 recording(s); https://freesound.org/s/125866/, https://freesound.org/s/93993/
+- xtrgamr (CC-BY-4.0): 2 recording(s); https://freesound.org/s/240225/, https://freesound.org/s/240225/ (freesound-laion-640k)
+- xtrgamr (CC-BY-3.0): 3 recording(s); https://freesound.org/s/257770/ (FSD50K), https://freesound.org/s/257788/, https://freesound.org/s/257810/
+- yadronoff (CC-BY-3.0): 2 recording(s); https://freesound.org/s/320406/, https://freesound.org/s/320418/
+- Yap_Audio_Production (CC-BY-3.0): 3 recording(s); https://freesound.org/s/218478/, https://freesound.org/s/219004/, https://freesound.org/s/219005/
+- ycbcr (CC-BY-3.0): 1 recording(s); https://freesound.org/people/ycbcr/sound/350574/
+- yiffcrime (CC-BY-3.0): 1 recording(s); https://freesound.org/s/477947/
+- YleArkisto (CC-BY-4.0): 58 recording(s); https://freesound.org/people/YleArkisto/sound/253283/, https://freesound.org/people/YleArkisto/sound/254898/, https://freesound.org/people/YleArkisto/sound/255252/, https://freesound.org/people/YleArkisto/sound/262679/, https://freesound.org/people/YleArkisto/sound/289684/ ...
+- YleArkisto (CC-BY-3.0): 10 recording(s); https://freesound.org/s/249724/, https://freesound.org/s/268238/, https://freesound.org/s/270815/, https://freesound.org/s/316882/, https://freesound.org/s/316884/ ...
+- YMB (CC-BY-3.0): 1 recording(s); https://freesound.org/s/325946/
+- Yolande180138 (CC-BY-3.0): 2 recording(s); https://freesound.org/s/445681/
+- Z_er0 (CC-BY-3.0): 2 recording(s); https://freesound.org/s/413036/, https://freesound.org/s/413042/
+- Zabuhailo (CC-BY-4.0): 5 recording(s); https://freesound.org/s/166269/, https://freesound.org/s/173064/, https://freesound.org/s/173065/, https://freesound.org/s/242406/
+- Zabuhailo (CC-BY-3.0): 1 recording(s); https://freesound.org/s/174433/
+- Zangrutz (CC-BY-3.0): 1 recording(s); https://freesound.org/s/155235/
+- zanox (CC-BY-3.0): 1 recording(s); https://freesound.org/s/533021/
+- zanwilliams190164 (CC-BY-3.0): 1 recording(s); https://freesound.org/s/492323/
+- Zeditez (CC-BY-3.0): 1 recording(s); https://freesound.org/s/170928/ (freesound-laion-640k)
+- zerolagtime (CC-BY-3.0): 2 recording(s); https://freesound.org/s/245033/, https://freesound.org/s/28669/
+- zimbot (CC-BY-3.0): 2 recording(s); https://freesound.org/s/244483/, https://freesound.org/s/244492/
+- zimbot (CC-BY-4.0): 1 recording(s); https://freesound.org/s/89402/
+- ZuluT (CC-BY-3.0): 1 recording(s); https://freesound.org/s/69289/
